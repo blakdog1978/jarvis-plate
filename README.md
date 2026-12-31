@@ -113,3 +113,12 @@ Se questo progetto ti è utile e vuoi offrirmi un caffè, puoi farlo con PayPal 
 Progetto **originale**, non un fork. Non è affiliato né approvato da **Plate Recognizer / Platerecognizer**, **Frigate**, **Home Assistant** o **RapidOCR**; tutti i marchi appartengono ai rispettivi proprietari.
 
 *Original project, not a fork. Not affiliated with or endorsed by Plate Recognizer, Frigate, Home Assistant or RapidOCR; all trademarks belong to their respective owners.*
+
+## Lingua del pannello / Panel language
+
+Il pannello web offre Italiano (predefinito), English e Deutsch.
+The language selector in the panel header saves the preference in the current
+browser. You can also use `?lang=it`, `?lang=en` or `?lang=de` in the panel URL.
+Only the UI is translated; recognition settings, entity IDs, MQTT topics,
+stored data and notification payloads are unchanged.
+Translations live in `jarvis_plate/app/static/translations.json`.

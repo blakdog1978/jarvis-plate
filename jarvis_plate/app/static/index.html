@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="it">
+<html lang="[[lang]]">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,7 +8,7 @@
 :root{--bg:#111418;--card:#1b2027;--line:#2b3340;--txt:#e8eef6;--mut:#8b98a9;--acc:#4da3ff;--ok:#2ecc71;--bad:#ff5f56}
 *{box-sizing:border-box}
 body{margin:0;font:14px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--txt)}
-header{display:flex;align-items:center;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:5}
+header{display:flex;align-items:center;flex-wrap:wrap;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:5}
 h1{font-size:16px;margin:0;font-weight:600}
 .badge{font-size:11px;padding:2px 8px;border-radius:999px;background:#22303f;color:var(--mut)}
 nav{display:flex;gap:6px;padding:10px 16px;flex-wrap:wrap}
@@ -46,211 +46,211 @@ dialog img{max-width:85vw;max-height:80vh;display:block}
 </style>
 </head>
 <body>
-<header><h1>🚗 Jarvis Plate</h1><span id="health" class="badge">…</span></header>
+<header><h1>🚗 Jarvis Plate</h1><span id="health" class="badge">…</span> <label class="mut" style="margin-left:auto" for="ui_lang">[[h:language]]</label><select id="ui_lang" aria-label="[[h:language]]"><option value="it">Italiano</option><option value="en">English</option><option value="de">Deutsch</option></select></header>
 <nav>
- <button data-t="overview" class="on">Panoramica</button>
- <button data-t="plates">Targhe</button>
- <button data-t="cameras">Camere</button>
- <button data-t="reads">Letture</button>
- <button data-t="pending">Da confermare <span id="pendBadge" class="badge"></span></button>
- <button data-t="notify">Notifiche</button>
- <button data-t="settings">Impostazioni</button>
+ <button data-t="overview" class="on">[[h:overview]]</button>
+ <button data-t="plates">[[h:plates]]</button>
+ <button data-t="cameras">[[h:cameras]]</button>
+ <button data-t="reads">[[h:reads]]</button>
+ <button data-t="pending">[[h:pending]] <span id="pendBadge" class="badge"></span></button>
+ <button data-t="notify">[[h:notify]]</button>
+ <button data-t="settings">[[h:settings]]</button>
 </nav>
 <main>
 <section id="overview" class="on">
-  <div class="card"><div class="k">Come funziona</div>
-  <div class="mut" style="margin-top:4px">1) L'auto attraversa le zone configurate · 2) l'app legge la targa · 3) se è nota esegue le sue azioni (cancello/garage) e notifica. Le targhe sconosciute finiscono in "Da confermare".</div></div>
+  <div class="card"><div class="k">[[h:how]]</div>
+  <div class="mut" style="margin-top:4px">[[h:how_text]]</div></div>
   <div class="card"><div class="grid">
-    <div><div class="k">Letture oggi</div><div class="v" id="s_today">–</div></div>
-    <div><div class="k">Non riconosciute oggi</div><div class="v" id="s_unknown">–</div></div>
-    <div><div class="k">Targhe in whitelist</div><div class="v" id="s_plates">–</div></div>
-    <div><div class="k">Letture totali</div><div class="v" id="s_total">–</div></div>
+    <div><div class="k">[[h:today]]</div><div class="v" id="s_today">–</div></div>
+    <div><div class="k">[[h:unknown_today]]</div><div class="v" id="s_unknown">–</div></div>
+    <div><div class="k">[[h:whitelist_count]]</div><div class="v" id="s_plates">–</div></div>
+    <div><div class="k">[[h:total]]</div><div class="v" id="s_total">–</div></div>
   </div></div>
   <div class="card">
-    <div class="k">Ultima lettura</div>
+    <div class="k">[[h:last]]</div>
     <div class="v" id="s_last">–</div>
     <div class="row" style="margin-top:12px">
-      <button class="ghost" onclick="openGate()">Apri cancello</button>
+      <button class="ghost" onclick="openGate()">[[h:open_gate]]</button>
     </div>
   </div>
 </section>
 
 <section id="plates">
-  <div class="card"><div class="mut">Qui gestisci le auto: targhe note, azioni da eseguire (cancello/garage), apertura automatica e condizioni.</div></div>
+  <div class="card"><div class="mut">[[h:plates_help]]</div></div>
   <div class="card">
     <div class="row">
-      <input id="p_plate" placeholder="Targa" class="grow" style="text-transform:uppercase">
-      <input id="p_label" placeholder="Etichetta (es. Auto famiglia)" class="grow">
-      <input id="p_owner" placeholder="Proprietario" class="grow">
-      <input id="p_until" type="date" title="Valida fino al">
-      <label class="mut"><input type="checkbox" id="p_allowed" checked> autorizzata</label>
-      <button class="act" onclick="savePlate()">Salva</button>
+      <input id="p_plate" placeholder="[[h:plate]]" class="grow" style="text-transform:uppercase">
+      <input id="p_label" placeholder="[[h:label_example]]" class="grow">
+      <input id="p_owner" placeholder="[[h:owner]]" class="grow">
+      <input id="p_until" type="date" title="[[h:valid_until]]">
+      <label class="mut"><input type="checkbox" id="p_allowed" checked> [[h:allowed_lower]]</label>
+      <button class="act" onclick="savePlate()">[[h:save]]</button>
     </div>
-    <div class="mut" style="margin-top:6px">Targhe convalidità vuota = permanente. Il match è tollerante a 2 caratteri.</div>
+    <div class="mut" style="margin-top:6px">[[h:valid_help]]</div>
   </div>
-  <div class="card"><table><thead><tr><th>Targa</th><th>Etichetta</th><th>Proprietario</th><th>Valida fino</th><th>Autorizzata</th><th>Auto</th><th>Auto dal / al</th><th>Azioni</th><th></th></tr></thead><tbody id="platesBody"></tbody></table></div>
+  <div class="card"><table><thead><tr><th>[[h:plate]]</th><th>[[h:label]]</th><th>[[h:owner]]</th><th>[[h:valid_to]]</th><th>[[h:allowed]]</th><th>[[h:auto]]</th><th>[[h:auto_window]]</th><th>[[h:actions]]</th><th></th></tr></thead><tbody id="platesBody"></tbody></table></div>
   <div class="card">
-    <div class="k">Per targa: azioni e avvisi</div>
+    <div class="k">[[h:plate_actions]]</div>
     <div class="row" style="margin-top:8px">
       <select id="tp_plate" class="grow" onchange="onPlatePick()"></select>
-      <button class="ghost" onclick="addAct()">+ azione</button>
-      <button class="act" onclick="saveActs()">Salva azioni</button>
+      <button class="ghost" onclick="addAct()">[[h:add_action]]</button>
+      <button class="act" onclick="saveActs()">[[h:save_actions]]</button>
     </div>
     <div id="a_rows" style="margin-top:8px"></div>
-    <div class="mut" style="margin-top:6px">Scegli il servizio (es. <b>Accendi interruttore</b>) e l'entità: nel menu compare il nome leggibile, con l'ID in secondo piano. Esecuzione solo per targhe autorizzate, con cooldown.</div>
-    <div class="k" style="margin-top:12px">Condizioni per l'apertura automatica</div>
+    <div class="mut" style="margin-top:6px">[[h:choose_service]] <b>[[h:turn_switch_on]]</b>[[h:service_help]]</div>
+    <div class="k" style="margin-top:12px">[[h:auto_conditions]]</div>
     <div id="cond_rows" style="margin-top:4px"></div>
     <div class="row" style="margin-top:4px">
-      <button class="ghost" onclick="addCondRow()">+ condizione</button>
-      <button class="act" onclick="saveConds()">Salva condizioni</button>
+      <button class="ghost" onclick="addCondRow()">[[h:add_condition]]</button>
+      <button class="act" onclick="saveConds()">[[h:save_conditions]]</button>
     </div>
-    <div class="mut" style="margin-top:4px">Tutte devono essere vere. Se vuoto, vale la condizione globale di "Apertura automatica".</div>
+    <div class="mut" style="margin-top:4px">[[h:all_conditions]]</div>
     <hr style="border:0;border-top:1px solid var(--line);margin:14px 0">
-    <div class="k">Avvisi per questa targa</div>
+    <div class="k">[[h:plate_alerts]]</div>
     <div class="row">
-      <label class="mut"><input type="checkbox" id="pn_on" onchange="togglePlateNotif()"> usa avvisi personalizzati per questa targa</label>
-      <button class="act" onclick="savePlateNotif()">Salva avvisi</button>
+      <label class="mut"><input type="checkbox" id="pn_on" onchange="togglePlateNotif()"> [[h:custom_alerts]]</label>
+      <button class="act" onclick="savePlateNotif()">[[h:save_alerts]]</button>
     </div>
     <div id="pn_state" class="mut" style="margin-top:6px"></div>
     <div id="pn_box" style="margin-top:8px">
-      <div class="k">Avvisi sull'apertura automatica</div>
+      <div class="k">[[h:opening_alerts]]</div>
       <div id="pn_events" style="margin-top:4px"></div>
-      <div class="k" style="margin-top:8px">Su quali servizi</div>
+      <div class="k" style="margin-top:8px">[[h:which_services]]</div>
       <div id="pn_targets" style="margin-top:4px"></div>
-      <div class="mut" style="margin-top:6px">I canali disponibili sono quelli attivi nella scheda Notifiche. Nessuna spunta = tutti.</div>
+      <div class="mut" style="margin-top:6px">[[h:available_channels]]</div>
     </div>
   </div>
   <div class="card">
-    <div class="k">Apertura automatica</div>
+    <div class="k">[[h:auto_open]]</div>
     <div class="row" style="margin-top:8px">
-      <label class="mut"><input type="checkbox" id="a_master"> Apertura automatica attiva</label>
-      <button class="ghost" onclick="bulkAuto(true)">Abilita auto per tutte</button>
-      <button class="ghost" onclick="bulkAuto(false)">Disabilita auto per tutte</button>
+      <label class="mut"><input type="checkbox" id="a_master"> [[h:auto_enabled]]</label>
+      <button class="ghost" onclick="bulkAuto(true)">[[h:enable_all]]</button>
+      <button class="ghost" onclick="bulkAuto(false)">[[h:disable_all]]</button>
     </div>
     <div class="row" style="margin-top:8px">
-      <input id="a_from" type="datetime-local" title="dalle">
-      <input id="a_to" type="datetime-local" title="alle">
-      <input id="a_cond" list="dl_cond" placeholder="condizione (entità opz.)" class="grow">
-      <input id="a_cond_state" placeholder="stato richiesto" style="width:140px" value="on">
-      <button class="act" onclick="saveAutoCfg()">Salva</button>
+      <input id="a_from" type="datetime-local" title="[[h:from]]">
+      <input id="a_to" type="datetime-local" title="[[h:to]]">
+      <input id="a_cond" list="dl_cond" placeholder="[[h:condition_optional]]" class="grow">
+      <input id="a_cond_state" placeholder="[[h:needed_state]]" style="width:140px" value="on">
+      <button class="act" onclick="saveAutoCfg()">[[h:save]]</button>
     </div>
     <div id="auto_status" class="mut" style="margin-top:6px"></div>
-    <div class="mut" style="margin-top:6px">"Sospendi" = nessuna apertura automatica (per esempio quando vuole gestire a mano). Per una festa con molti ospiti, di norma si <b>sospende</b> l'automatismo e si tiene il cancello aperto. Il master è anche lo switch HA <code>switch.jarvis_plate_auto_apertura_targhe</code>.</div>
+    <div class="mut" style="margin-top:6px">[[h:pause_help]] <b>[[h:pause]]</b> [[h:pause_end]] <code>switch.jarvis_plate_auto_apertura_targhe</code>.</div>
   </div>
   <div class="card">
-    <div class="k">Comando cancello</div>
+    <div class="k">[[h:gate_command]]</div>
     <div class="row" style="margin-top:8px">
-      <input id="g_svc" list="dl_gate_services" placeholder="servizio (es. switch.turn_on)" class="grow">
-      <input id="g_ent" list="dl_gate_ent" placeholder="entità (es. accendi cancello)" class="grow">
-      <button class="act" onclick="saveGateCfg()">Salva</button>
+      <input id="g_svc" list="dl_gate_services" placeholder="[[h:service_example]]" class="grow">
+      <input id="g_ent" list="dl_gate_ent" placeholder="[[h:gate_entity]]" class="grow">
+      <button class="act" onclick="saveGateCfg()">[[h:save]]</button>
     </div>
-    <div class="mut" style="margin-top:4px">Usato dal pulsante "Apri cancello" in Panoramica. Le azioni delle singole targhe restano indipendenti.</div>
+    <div class="mut" style="margin-top:4px">[[h:gate_help]]</div>
   </div>
 </section>
 
 <section id="cameras">
-  <div class="card"><div class="mut">Telecamere usate per leggere le targhe. Per la camera del cancello: si legge quando l'auto entra nella zona <b>controllo_targa</b> e solo se l'entità di direzione ha lo stato indicato (es. cancello chiuso = ingresso).</div></div>
+  <div class="card"><div class="mut">[[h:camera_help]] <b>controllo_targa</b> [[h:camera_help_end]]</div></div>
   <div class="card">
-    <div class="k">Prova lettura</div>
+    <div class="k">[[h:test_read]]</div>
     <div class="row" style="margin-top:6px">
       <select id="scanCam" class="grow"></select>
-      <button class="act" onclick="scan()">Scansiona ora</button>
+      <button class="act" onclick="scan()">[[h:scan_now]]</button>
     </div>
-    <div id="scanOut" class="mut" style="margin-top:8px">Strumento di test: scatta e legge subito dalla camera scelta.</div>
+    <div id="scanOut" class="mut" style="margin-top:8px">[[h:scan_help]]</div>
   </div>
   <div class="card">
     <div class="row">
       <select id="c_entity" class="grow" onchange="onCamPick()"></select>
-      <input id="c_name" placeholder="Nome camera" class="grow">
-      <input id="c_zone" placeholder="Zona (es. cancello)" style="width:150px">
-      <button class="act" onclick="saveCamera()">Aggiungi / aggiorna</button>
+      <input id="c_name" placeholder="[[h:camera_name]]" class="grow">
+      <input id="c_zone" placeholder="[[h:zone_example]]" style="width:150px">
+      <button class="act" onclick="saveCamera()">[[h:add_update]]</button>
     </div>
     <div class="row" style="margin-top:8px">
-      <div class="grow"><div class="k">Solo se (entità di direzione, opz.)</div><input id="c_req_ent" list="dl_entities" placeholder="es. sensore cancello" style="width:100%"></div>
-      <div><div class="k">Stato richiesto</div><input id="c_req_state" placeholder="off" value="off" style="width:140px"></div>
+      <div class="grow"><div class="k">[[h:only_if]]</div><input id="c_req_ent" list="dl_entities" placeholder="[[h:gate_sensor]]" style="width:100%"></div>
+      <div><div class="k">[[h:required_state]]</div><input id="c_req_state" placeholder="off" value="off" style="width:140px"></div>
     </div>
     <details style="margin-top:10px">
-      <summary class="mut" style="cursor:pointer">Opzioni avanzate (sensore targa, entità di trigger)</summary>
+      <summary class="mut" style="cursor:pointer">[[h:advanced]]</summary>
       <div class="row" style="margin-top:8px">
-        <div class="grow"><div class="k">Paese targa (formato)</div><select id="c_country" style="width:100%"><option value="">— come impostazione globale —</option></select></div>
+        <div class="grow"><div class="k">[[h:country]]</div><select id="c_country" style="width:100%"><option value="">[[h:global_default]]</option></select></div>
       </div>
       <div class="row" style="margin-top:8px">
-        <div class="grow"><div class="k">Condizioni aggiuntive (tutte vere, una per riga: entity_id=stato)</div><textarea id="c_conds" rows="3" style="width:100%" placeholder="script.etichetta_mondeo=off\nscript.uscita_ford_mondeo_automatica=off"></textarea></div>
+        <div class="grow"><div class="k">[[h:extra_conditions]]</div><textarea id="c_conds" rows="3" style="width:100%" placeholder="script.etichetta_mondeo=off\nscript.uscita_ford_mondeo_automatica=off"></textarea></div>
       </div>
       <div class="row" style="margin-top:8px">
-        <input id="c_sensor" list="dl_sensors" placeholder="Sensore targa locale (opz.)" class="grow">
+        <input id="c_sensor" list="dl_sensors" placeholder="[[h:local_plate_sensor]]" class="grow">
       </div>
       <div class="row" style="margin-top:8px">
-        <div class="grow"><div class="k">Entità che fa scattare la lettura (zona di ingresso)</div><div id="c_seq_list" style="margin-top:6px"></div></div>
-        <div><div class="k">Finestra (s)</div><input id="c_seq_w" type="number" value="30" style="width:110px"></div>
+        <div class="grow"><div class="k">[[h:trigger_entity]]</div><div id="c_seq_list" style="margin-top:6px"></div></div>
+        <div><div class="k">[[h:window]]</div><input id="c_seq_w" type="number" value="30" style="width:110px"></div>
       </div>
-      <div class="row" style="margin-top:6px"><button class="ghost" onclick="addSeqZone()">+ entità</button></div>
+      <div class="row" style="margin-top:6px"><button class="ghost" onclick="addSeqZone()">[[h:add_entity]]</button></div>
     </details>
   </div>
-  <div class="card"><table><thead><tr><th>Nome</th><th>Camera</th><th>Sensore targa</th><th>Zona</th><th>Trigger lettura</th><th></th></tr></thead><tbody id="camsBody"></tbody></table></div>
+  <div class="card"><table><thead><tr><th>[[h:name]]</th><th>[[h:camera]]</th><th>[[h:plate_sensor]]</th><th>[[h:zone]]</th><th>[[h:read_trigger]]</th><th></th></tr></thead><tbody id="camsBody"></tbody></table></div>
 </section>
 
 <section id="reads">
-  <div class="card"><div class="mut">Storico delle letture con immagine, punteggio e fonte (cloud o locale).</div></div>
-  <div class="card"><div class="row"><button class="ghost" onclick="loadReads()">Aggiorna</button><span class="mut">ultime 50</span></div></div>
-  <div class="card"><table><thead><tr><th>Foto</th><th>Targa</th><th>Score</th><th>Camera</th><th>Fonte</th><th>Esito</th><th>Quando</th></tr></thead><tbody id="readsBody"></tbody></table></div>
+  <div class="card"><div class="mut">[[h:history_help]]</div></div>
+  <div class="card"><div class="row"><button class="ghost" onclick="loadReads()">[[h:refresh]]</button><span class="mut">[[h:last_50]]</span></div></div>
+  <div class="card"><table><thead><tr><th>[[h:photo]]</th><th>[[h:plate]]</th><th>[[h:confidence]]</th><th>[[h:camera]]</th><th>[[h:source]]</th><th>[[h:result]]</th><th>[[h:when]]</th></tr></thead><tbody id="readsBody"></tbody></table></div>
 </section>
 
 <section id="pending">
-  <div class="card"><div class="k">Targhe sconosciute da confermare</div>
-  <div class="mut" style="margin-top:4px">Aggiungile alla whitelist, con l'immagine dello scatto. Se rifiuti, restano solo nello storico.</div></div>
+  <div class="card"><div class="k">[[h:unknown_pending]]</div>
+  <div class="mut" style="margin-top:4px">[[h:pending_help]]</div></div>
   <div id="pendList"></div>
 </section>
 
 <section id="notify">
-  <div class="card"><div class="mut">Impostazioni predefinite per <b>tutte le targhe</b>. Se una singola targa deve essere diversa, attiva la personalizzazione in <b>Targhe → Per targa: azioni e avvisi → Avvisi per questa targa</b>.</div></div>
+  <div class="card"><div class="mut">[[h:defaults_for]] <b>[[h:all_plates]]</b>[[h:customize_help]] <b>[[h:plate_alert_path]]</b>.</div></div>
   <div class="card">
-    <div class="k">Eventi da notificare</div>
+    <div class="k">[[h:notify_events]]</div>
     <div id="n_events" style="margin-top:8px"></div>
-    <div class="mut" style="margin-top:6px">Valori predefiniti per tutte le targhe (salvo personalizzazioni in Targhe).</div>
+    <div class="mut" style="margin-top:6px">[[h:notify_defaults]]</div>
   </div>
   <div class="card">
-    <div class="k">Servizi di notifica disponibili (quelli già configurati in HA)</div>
+    <div class="k">[[h:notify_services]]</div>
     <div id="n_catalog" style="margin-top:8px"></div>
     <div class="row" style="margin-top:8px">
-      <button class="act" onclick="saveNotif()">Salva notifiche</button>
-      <button class="ghost" onclick="testNotif()">Invia test</button>
+      <button class="act" onclick="saveNotif()">[[h:save_notify]]</button>
+      <button class="ghost" onclick="testNotif()">[[h:send_test]]</button>
     </div>
-    <div class="mut" style="margin-top:6px">Spunta i servizi da usare: app mobile, Telegram (con chat ID), notifica persistente in HA, Alexa, ecc. Tutti i servizi sono quelli realmente presenti in Home Assistant.</div>
+    <div class="mut" style="margin-top:6px">[[h:notify_help]]</div>
   </div>
 </section>
 
 <section id="settings">
-  <div class="card"><div class="k">Impostazioni generali</div>
-  <div class="mut" style="margin-top:4px">Token e parametri di lettura, retention e collegamento MQTT. Le notifiche si configurano nella scheda <b>Notifiche</b>; il cancello nella scheda <b>Targhe → Apertura automatica</b>.</div></div>
+  <div class="card"><div class="k">[[h:general_settings]]</div>
+  <div class="mut" style="margin-top:4px">[[h:settings_help]] <b>[[h:notify]]</b>[[h:gate_tab]] <b>[[h:gate_path]]</b>.</div></div>
   <div class="card"><div class="grid">
-    <div><div class="k">Token Plate Recognizer</div><input id="cfg_token" class="grow" style="width:100%" placeholder="incolla token"></div>
-    <div><div class="k">Paese targa (formato)</div><select id="cfg_country" style="width:100%" onchange="onCountryChange()"></select></div>
-    <div><div class="k">Regioni Plate Recognizer (es. it,fr)</div><input id="cfg_region" style="width:100%"></div>
-    <div id="cfg_regex_wrap" style="display:none"><div class="k">Regex personalizzata (A-Z0-9, senza ^$)</div><input id="cfg_plate_regex" style="width:100%" placeholder="es. [A-Z]{2}[0-9]{3}[A-Z]{2}"></div>
-    <div><div class="k">Score minimo</div><input id="cfg_score" type="number" step="0.01" style="width:100%"></div>
-    <div><div class="k">Cooldown (s)</div><input id="cfg_cooldown" type="number" style="width:100%"></div>
-    <div><div class="k">Budget chiamate/giorno</div><input id="cfg_budget" type="number" style="width:100%"></div>
-    <div><div class="k">Retention giorni</div><input id="cfg_retention" type="number" style="width:100%"></div>
-    <div><div class="k">Motore OCR</div><select id="cfg_ocr_engine" style="width:100%"><option value="cloud">Cloud (Plate Recognizer)</option><option value="hybrid">Locale + fallback cloud</option><option value="local">Solo locale (RapidOCR)</option></select></div>
-    <div><div class="k">Confidenza minima OCR locale</div><input id="cfg_ocr_score" type="number" step="0.01" style="width:100%"></div>
-    <div><div class="k">MQTT host</div><input id="cfg_mq_host" style="width:100%" placeholder="core-mosquitto"></div>
-    <div><div class="k">MQTT porta</div><input id="cfg_mq_port" type="number" style="width:100%"></div>
-    <div><div class="k">MQTT utente</div><input id="cfg_mq_user" style="width:100%"></div>
-    <div><div class="k">MQTT password</div><input id="cfg_mq_pass" type="password" style="width:100%"></div>
+    <div><div class="k">[[h:pr_token]]</div><input id="cfg_token" class="grow" style="width:100%" placeholder="[[h:paste_token]]"></div>
+    <div><div class="k">[[h:country]]</div><select id="cfg_country" style="width:100%" onchange="onCountryChange()"></select></div>
+    <div><div class="k">[[h:pr_region]]</div><input id="cfg_region" style="width:100%"></div>
+    <div id="cfg_regex_wrap" style="display:none"><div class="k">[[h:regex]]</div><input id="cfg_plate_regex" style="width:100%" placeholder="[[h:regex_example]]"></div>
+    <div><div class="k">[[h:min_score]]</div><input id="cfg_score" type="number" step="0.01" style="width:100%"></div>
+    <div><div class="k">[[h:cooldown]]</div><input id="cfg_cooldown" type="number" style="width:100%"></div>
+    <div><div class="k">[[h:budget]]</div><input id="cfg_budget" type="number" style="width:100%"></div>
+    <div><div class="k">[[h:retention]]</div><input id="cfg_retention" type="number" style="width:100%"></div>
+    <div><div class="k">[[h:ocr_engine]]</div><select id="cfg_ocr_engine" style="width:100%"><option value="cloud">Cloud (Plate Recognizer)</option><option value="hybrid">[[h:hybrid]]</option><option value="local">[[h:local]]</option></select></div>
+    <div><div class="k">[[h:local_confidence]]</div><input id="cfg_ocr_score" type="number" step="0.01" style="width:100%"></div>
+    <div><div class="k">[[h:mqtt_host]]</div><input id="cfg_mq_host" style="width:100%" placeholder="core-mosquitto"></div>
+    <div><div class="k">[[h:mqtt_port]]</div><input id="cfg_mq_port" type="number" style="width:100%"></div>
+    <div><div class="k">[[h:mqtt_user]]</div><input id="cfg_mq_user" style="width:100%"></div>
+    <div><div class="k">[[h:mqtt_password]]</div><input id="cfg_mq_pass" type="password" style="width:100%"></div>
   </div>
-  <div class="row" style="margin-top:12px"><button class="act" onclick="saveCfg()">Salva impostazioni</button></div>
+  <div class="row" style="margin-top:12px"><button class="act" onclick="saveCfg()">[[h:save_settings]]</button></div>
   </div>
   <div class="card">
-    <div class="k">Video e trigger</div>
+    <div class="k">[[h:video_trigger]]</div>
     <div class="row" style="margin-top:8px">
-      <input id="cfg_video_base" class="grow" placeholder="go2rtc (es. http://go2rtc.local:1984)">
-      <button class="ghost" onclick="loadStreams()">Carica stream</button>
-      <label class="mut"><input type="checkbox" id="cfg_frigate_mqtt"> usa eventi Frigate (MQTT)</label>
-      <button class="act" onclick="saveVideoCfg()">Salva</button>
+      <input id="cfg_video_base" class="grow" placeholder="[[h:go2rtc_example]]">
+      <button class="ghost" onclick="loadStreams()">[[h:load_streams]]</button>
+      <label class="mut"><input type="checkbox" id="cfg_frigate_mqtt"> [[h:frigate_events]]</label>
+      <button class="act" onclick="saveVideoCfg()">[[h:save]]</button>
     </div>
     <div id="video_cams" style="margin-top:10px"></div>
-    <div class="mut" style="margin-top:6px">Per ogni camera: <b>stream go2rtc</b> (alta qualità, es. reolink_1), <b>camera Home Assistant</b> (snapshot 640x360) o <b>URL immagine</b> personalizzato. Senza Frigate basta "Camera HA".</div>
+    <div class="mut" style="margin-top:6px">[[h:per_camera]] <b>[[h:go2rtc_stream]]</b> [[h:quality]] <b>[[h:ha_camera]]</b> [[h:snapshot_or]] <b>[[h:image_url]]</b> [[h:custom_image]]</div>
   </div>
 </section>
 </main>
@@ -265,8 +265,45 @@ dialog img{max-width:85vw;max-height:80vh;display:block}
 <datalist id="dl_streams"></datalist>
 <dialog id="imgDlg"><img id="imgBig" alt=""></dialog>
 <script>
+// UI language only; no changes to recognition settings or Home Assistant entities.
+const LANGUAGE_KEY = 'jarvis-plate.ui-language';
+const UI_LANG = document.documentElement.lang;
+const languageSelect = document.getElementById('ui_lang');
+languageSelect.value = UI_LANG;
+function switchLanguage(lang, remember=true) {
+  if (!['it','en','de'].includes(lang)) return;
+  if (remember) { try { localStorage.setItem(LANGUAGE_KEY, lang); } catch(e) {} }
+  const url = new URL(location.href);
+  url.searchParams.set('lang', lang);
+  const tab = document.querySelector('nav button.on')?.dataset.t;
+  if (remember && tab) url.searchParams.set('tab',tab);
+  if (lang !== UI_LANG) location.replace(url.href);
+}
+languageSelect.addEventListener('change',()=>switchLanguage(languageSelect.value));
+try {
+  if (!new URLSearchParams(location.search).has('lang')) {
+    const saved=localStorage.getItem(LANGUAGE_KEY);
+    if (saved && saved!==UI_LANG) switchLanguage(saved,false);
+  }
+} catch(e) {}
 const API = location.origin + location.pathname.replace(/\/?$/,'/') + 'api/';
 const $ = s => document.querySelector(s);
+const SOURCE_LABELS = {cloud:[[j:source_cloud]],local:[[j:source_local]],frigate:[[j:source_frigate]]};
+const ERROR_LABELS = {
+  'cooldown':[[j:error_cooldown]],
+  'token Plate Recognizer non configurato':[[j:error_missing_token]],
+  'budget giornaliero chiamate raggiunto':[[j:error_budget]],
+  'scansione già in corso':[[j:error_busy]],
+  'gate_entity non configurata':[[j:error_gate]]
+};
+function errorLabel(error) {
+  const value = String(error??'');
+  if (Object.hasOwn(ERROR_LABELS,value)) return ERROR_LABELS[value];
+  if (/^camera '.*' non configurata$/.test(value) && UI_LANG!=='it') return [[j:error_camera]]+': '+value.match(/^camera '(.*)' non configurata$/)[1];
+  if (value.startsWith('snapshot fallito: ')) return [[j:error_snapshot]]+value.slice('snapshot fallito: '.length);
+  if (value.startsWith('errore rete: ')) return [[j:error_network]]+value.slice('errore rete: '.length);
+  return value;
+}
 const esc = s => String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 let ENTS = {};
 const ename = id => ENTS[id] || id || '';
@@ -286,16 +323,16 @@ document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{
   ({overview:loadOverview,plates:loadPlates,cameras:loadCams,reads:loadReads,settings:loadCfg,notify:loadNotif}[b.dataset.t]||(()=>{}))();
   if(['plates','cameras','rules','pending','notify'].includes(b.dataset.t))ensureLists();
 });
-async function loadHealth(){try{const h=await j('health');$('#health').textContent=(h.ha?'HA ok':'HA ko')+' · '+(h.mqtt?'MQTT ok':'MQTT off')+' · '+(h.pr_token?'token ok':'no token');$('#health').className='badge'}catch(e){$('#health').textContent='offline'}}
+async function loadHealth(){try{const h=await j('health');$('#health').textContent=(h.ha?[[j:ha_ok]]:[[j:ha_error]])+' · '+(h.mqtt?[[j:mqtt_ok]]:[[j:mqtt_off]])+' · '+(h.pr_token?[[j:token_ok]]:[[j:no_token]]);$('#health').className='badge'}catch(e){$('#health').textContent=[[j:offline]]}}
 async function loadOverview(){
   try{const s=await j('stats');$('#s_today').textContent=s.today;$('#s_unknown').textContent=s.unknown_today;$('#s_plates').textContent=s.plates;$('#s_total').textContent=s.total;
     $('#s_last').textContent=s.last&&s.last.plate?(`${s.last.plate} · ${s.last.camera} · ${(+s.last.score).toFixed(2)}`):'–';}catch(e){}
-  const c=await j('cameras');const sel=$('#scanCam');if(sel)sel.innerHTML=(c.configured||[]).filter(x=>x.enabled!==false).map(x=>`<option value="${esc(x.name)}">${esc(x.name)}${x.zone?' · zona '+esc(x.zone):''}</option>`).join('');
+  const c=await j('cameras');const sel=$('#scanCam');if(sel)sel.innerHTML=(c.configured||[]).filter(x=>x.enabled!==false).map(x=>`<option value="${esc(x.name)}">${esc(x.name)}${x.zone?[[j:zone_prefix]]+esc(x.zone):''}</option>`).join('');
   loadHealth();
 }
-async function scan(){const cam=$('#scanCam').value;const out=$('#scanOut');out.textContent='Scansione…';
-  try{const r=await j('scan/'+encodeURIComponent(cam),{method:'POST'});out.textContent=r.ok?(r.plate?`Letta ${r.plate} (${(r.score||0).toFixed(2)})${r.allowed?' · autorizzata':' · non autorizzata'}`:'Nessuna targa'):'Errore: '+r.error;loadOverview()}catch(e){out.textContent='Errore: '+e.message}}
-async function openGate(){try{const r=await j('open_gate',{method:'POST'});toast(r.ok?'Cancello aperto':'Errore: '+r.error)}catch(e){toast('Errore')}}
+async function scan(){const cam=$('#scanCam').value;const out=$('#scanOut');out.textContent=[[j:scanning]];
+  try{const r=await j('scan/'+encodeURIComponent(cam),{method:'POST'});out.textContent=r.ok?(r.plate?`${[[j:read_plate]]}${r.plate} (${(r.score||0).toFixed(2)})${r.allowed?[[j:allowed_suffix]]:[[j:not_allowed_suffix]]}`:[[j:no_plate]]):[[j:read_error]]+errorLabel(r.error);loadOverview()}catch(e){out.textContent=[[j:read_error]]+e.message}}
+async function openGate(){try{const r=await j('open_gate',{method:'POST'});toast(r.ok?[[j:gate_opened]]:[[j:read_error]]+errorLabel(r.error))}catch(e){toast([[j:error]])}}
 let PLATES={};
 async function loadPlates(){const rows=await j('plates');PLATES={};rows.forEach(p=>PLATES[p.plate]=p);
   $('#platesBody').innerHTML=rows.map(p=>`<tr><td><b>${esc(p.plate)}</b></td><td>${esc(p.label)}</td><td>${esc(p.owner)}</td><td>${esc(p.valid_until)}</td>
@@ -303,8 +340,8 @@ async function loadPlates(){const rows=await j('plates');PLATES={};rows.forEach(
   <td><input type="checkbox" data-auto="${esc(p.plate)}" ${p.auto_enabled?'checked':''} onchange="toggleAuto('${esc(p.plate)}',this.checked)"></td>
   <td><input type="datetime-local" id="af_${esc(p.plate)}" value="${esc(p.auto_from||'')}" onchange="saveSched('${esc(p.plate)}')" style="width:170px">
       <input type="datetime-local" id="at_${esc(p.plate)}" value="${esc(p.auto_to||'')}" onchange="saveSched('${esc(p.plate)}')" style="width:170px"></td>
-  <td class="mut">${parseActs(p.actions).length} az.</td>
-  <td><button class="ghost danger" onclick="delPlate('${esc(p.plate)}')">elimina</button></td></tr>`).join('')||'<tr><td colspan="9" class="mut">Nessuna targa</td></tr>';
+  <td class="mut">${parseActs(p.actions).length}[[h:actions_short]]</td>
+  <td><button class="ghost danger" onclick="delPlate('${esc(p.plate)}')">[[h:delete]]</button></td></tr>`).join('')||'<tr><td colspan="9" class="mut">[[h:no_plate]]</td></tr>';
   const sel=$('#tp_plate');const cur=sel.value;sel.innerHTML=rows.map(p=>`<option value="${esc(p.plate)}">${esc(p.plate)} — ${esc(p.label||p.owner||'')}</option>`).join('');
   if(cur)sel.value=cur;onPlatePick();
   try{const c=await j('config');$('#a_master').checked=c.auto_actions!==false;$('#a_from').value=c.auto_time_start||'';
@@ -315,17 +352,17 @@ function inWin(s,e){if(!s||!e)return true;const d=new Date();const p=x=>String(x
   const hm=p(d.getHours())+':'+p(d.getMinutes());return s<=e?(s<=hm&&hm<=e):(hm>=s||hm<=e)}
 function autoStatus(c){const el=$('#auto_status');if(!el)return;
   let t='';
-  if(c.auto_actions===false)t='🔴 Master spento: nessuna apertura automatica.';
-  else if(!inWin(c.auto_time_start||'',c.auto_time_end||''))t='⏸️ Fuori dalla finestra oraria: ora non apre automaticamente.';
-  else t='🟢 Apertura automatica operativa ora.';
-  if(c.auto_condition_entity)t+=' Condizione: '+ename(c.auto_condition_entity)+' = '+(c.auto_condition_state||'on')+'.';
+  if(c.auto_actions===false)t=[[j:master_off]];
+  else if(!inWin(c.auto_time_start||'',c.auto_time_end||''))t=[[j:outside_window]];
+  else t=[[j:auto_active]];
+  if(c.auto_condition_entity)t+=[[j:condition_label]]+ename(c.auto_condition_entity)+' = '+(c.auto_condition_state||'on')+'.';
   el.textContent=t}
 async function savePlate(){const b={plate:$('#p_plate').value,label:$('#p_label').value,owner:$('#p_owner').value,valid_until:$('#p_until').value,allowed:$('#p_allowed').checked};
-  await j('plates',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)});$('#p_plate').value='';$('#p_label').value='';$('#p_owner').value='';$('#p_until').value='';$('#p_allowed').checked=true;loadPlates();toast('Targa salvata')}
-async function delPlate(p){if(!confirm('Eliminare '+p+'?'))return;await j('plates/'+encodeURIComponent(p),{method:'DELETE'});loadPlates()}
+  await j('plates',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)});$('#p_plate').value='';$('#p_label').value='';$('#p_owner').value='';$('#p_until').value='';$('#p_allowed').checked=true;loadPlates();toast([[j:plate_saved]])}
+async function delPlate(p){if(!confirm([[j:delete_question]]+p+'?'))return;await j('plates/'+encodeURIComponent(p),{method:'DELETE'});loadPlates()}
 function onPlatePick(){loadActs();loadPlateNotif();loadConds()}
 function condRow(ent,st){const d=document.createElement('div');d.className='row';d.style.margin='4px 0';
-  d.innerHTML=`<input list="dl_entities" placeholder="entità (es. Fuori buio)" class="grow" value="${esc(ent||'')}"><input placeholder="stato richiesto" style="width:150px" value="${esc(st||'on')}"><button class="ghost danger" onclick="this.parentNode.remove()">×</button>`;
+  d.innerHTML=`<input list="dl_entities" placeholder="[[h:entity_dark]]" class="grow" value="${esc(ent||'')}"><input placeholder="[[h:needed_state]]" style="width:150px" value="${esc(st||'on')}"><button class="ghost danger" onclick="this.parentNode.remove()">×</button>`;
   $('#cond_rows').appendChild(d)}
 function loadConds(){const p=PLATES[$('#tp_plate').value];$('#cond_rows').innerHTML='';
   let cs=[];try{cs=JSON.parse(p&&p.conditions?p.conditions:'[]')}catch(e){}
@@ -334,72 +371,73 @@ function addCondRow(){condRow('','on')}
 async function saveConds(){const plate=$('#tp_plate').value;const p=PLATES[plate];if(!p)return;
   const cs=[...$('#cond_rows').children].map(d=>{const i=d.querySelectorAll('input');return{entity_id:i[0].value.trim(),state:i[1].value.trim()||'on'}}).filter(c=>c.entity_id);
   await j('plates',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...p,plate,conditions:cs})});
-  toast('Condizioni salvate per '+plate);loadPlates()}
-function editPlateActs(plate){$('#tp_plate').value=plate;onPlatePick();$('#a_rows').scrollIntoView({behavior:'smooth',block:'center'});toast('Modifica azioni per '+plate)}
+  toast([[j:conditions_saved]]+plate);loadPlates()}
+function editPlateActs(plate){$('#tp_plate').value=plate;onPlatePick();$('#a_rows').scrollIntoView({behavior:'smooth',block:'center'});toast([[j:edit_actions]]+plate)}
 async function toggleAuto(plate,on){const p=PLATES[plate];if(!p)return;
   await j('plates',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...p,plate,auto_enabled:on})});
-  toast((on?'Auto attiva':'Auto disattiva')+' per '+plate);PLATES[plate].auto_enabled=on?1:0}
+  toast((on?[[j:auto_on]]:[[j:auto_off]])+[[j:for_plate]]+plate);PLATES[plate].auto_enabled=on?1:0}
 async function toggleAllowed(plate,on){const p=PLATES[plate];if(!p)return;
   await j('plates',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...p,plate,allowed:on})});
-  toast((on?'Autorizzata':'Non autorizzata')+' '+plate);PLATES[plate].allowed=on?1:0}
+  toast((on?[[j:allowed]]:[[j:not_allowed]])+' '+plate);PLATES[plate].allowed=on?1:0}
 async function saveSched(plate){const p=PLATES[plate];if(!p)return;
   const f=document.getElementById('af_'+plate),t=document.getElementById('at_'+plate);
   await j('plates',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...p,plate,auto_from:f?f.value:'',auto_to:t?t.value:''})});
-  toast('Finestra auto salvata per '+plate);loadPlates()}
-async function bulkAuto(on){if(!confirm(on?'Attivare l\'apertura automatica per TUTTE le targhe?':'Sospendere l\'apertura automatica per TUTTE le targhe?'))return;
+  toast([[j:auto_window_saved]]+plate);loadPlates()}
+async function bulkAuto(on){if(!confirm(on?[[j:enable_all_confirm]]:[[j:disable_all_confirm]]))return;
   const r=await j('plates/auto_all',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({enabled:on})});
-  toast((on?'Attivate':'Disattivate')+' '+r.plates+' targhe');loadPlates()}
+  toast((on?[[j:enabled_count]]:[[j:disabled_count]])+' '+r.plates+[[j:plate_count]]);loadPlates()}
 async function saveAutoCfg(){const b={auto_actions:$('#a_master').checked,auto_time_start:$('#a_from').value,auto_time_end:$('#a_to').value,
   auto_condition_entity:$('#a_cond').value.trim(),auto_condition_state:$('#a_cond_state').value.trim()||'on'};
-  await j('config',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)});toast('Apertura automatica aggiornata')}
+  await j('config',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)});toast([[j:auto_updated]])}
 async function saveGateCfg(){const b={gate_service:$('#g_svc').value.trim()||'switch.turn_on',gate_entity:$('#g_ent').value.trim()};
-  await j('config',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)});toast('Comando cancello aggiornato')}
+  await j('config',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)});toast([[j:gate_updated]])}
 function actRow(service,entity){const d=document.createElement('div');d.className='row';d.style.margin='6px 0';
-  d.innerHTML=`<input list="dl_services" placeholder="servizio (es. switch.turn_on)" class="grow" value="${esc(service||'')}"><input list="dl_entities" placeholder="entità (scrivi il nome o l'ID)" class="grow" value="${esc(entity||'')}"><button class="ghost danger" onclick="this.parentNode.remove()">×</button>`;
+  d.innerHTML=`<input list="dl_services" placeholder="[[h:service_example]]" class="grow" value="${esc(service||'')}"><input list="dl_entities" placeholder="[[h:entity_name]]" class="grow" value="${esc(entity||'')}"><button class="ghost danger" onclick="this.parentNode.remove()">×</button>`;
   $('#a_rows').appendChild(d)}
 function loadActs(){const p=PLATES[$('#tp_plate').value];$('#a_rows').innerHTML='';
   let acts=parseActs(p&&p.actions);
   if(!acts.length)acts=[{service:'',entity_id:''}];
   acts.forEach(a=>actRow(a.service,a.entity_id));refreshHints()}
-async function saveActs(){const plate=$('#tp_plate').value;const p=PLATES[plate];if(!p)return toast('Scegli una targa');
+async function saveActs(){const plate=$('#tp_plate').value;const p=PLATES[plate];if(!p)return toast([[j:choose_plate]]);
   const acts=[...$('#a_rows').children].map(d=>{const i=d.querySelectorAll('input');return{service:i[0].value.trim(),entity_id:i[1].value.trim()}}).filter(a=>a.service);
   await j('plates',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...p,plate,actions:acts})});
-  toast('Azioni salvate per '+plate);loadPlates()}
+  toast([[j:actions_saved]]+plate);loadPlates()}
 function tgtRow(service,data,enabled){const d=document.createElement('div');d.className='row';d.style.margin='6px 0';
-  d.innerHTML=`<input list="dl_services" placeholder="servizio (es. telegram_bot.send_message)" class="grow" value="${esc(service||'')}">
-    <input placeholder='dati JSON (es. {"target": ["123456789"]})' class="grow" value="${esc(data||'')}">
-    <label class="mut"><input type="checkbox" ${enabled!==false?'checked':''}> on</label>
+  d.innerHTML=`<input list="dl_services" placeholder="[[h:telegram_service]]" class="grow" value="${esc(service||'')}">
+    <input placeholder='[[h:json_data]]' class="grow" value="${esc(data||'')}">
+    <label class="mut"><input type="checkbox" ${enabled!==false?'checked':''}> [[h:target_on]]</label>
     <button class="ghost danger" onclick="this.parentNode.remove()">×</button>`;
   $('#n_targets').appendChild(d)}
 
-const EVENTS={known:'Targhe conosciute',unknown:'Targhe sconosciute',action:'Apertura automatica eseguita',noaction:'Apertura automatica non eseguita'};
+const EVENTS={known:[[j:known_event]],unknown:[[j:unknown_event]],action:[[j:action_event]],noaction:[[j:noaction_event]]};
 function parseActs(a){if(Array.isArray(a))return a;try{let v=JSON.parse(a||'[]');if(typeof v==='string')v=JSON.parse(v||'[]');return Array.isArray(v)?v:[]}catch(e){return[]}}
 function evCfg(n,k){const v=n[k];if(typeof v==='object'&&v)return{enabled:!!v.enabled,targets:v.targets||[]};return{enabled:!!v,targets:[]}}
 let NOTIF_CFG={};
 let TARGETS_CAT=[];
-function svcLabel(svc){const it=TARGETS_CAT.find(i=>i.service===svc);return (it&&it.label)||svc||''}
+function notifyLabel(it){return it.service==='persistent_notification.create'?[[j:persistent_notification]]:it.label}
+function svcLabel(svc){const it=TARGETS_CAT.find(i=>i.service===svc);return (it&&notifyLabel(it))||svc||''}
 async function loadNotif(){const c=await j('config');const n=c.notifications||{};NOTIF_CFG=n;
   TARGETS_CAT=await j('notify_targets');
   const cur=n.targets||[];
   $('#n_catalog').innerHTML=TARGETS_CAT.map(it=>{const t=cur.find(x=>x.service===it.service);const on=!!t;
     const chat=(t&&t.data&&t.data.chat_id)||it.chat_id||'';
-    return `<div class="row" style="margin:6px 0"><label class="mut grow"><input type="checkbox" class="cat_on" data-svc="${esc(it.service)}" ${on?'checked':''}> ${esc(it.label)} <span class="mut">(${esc(it.service)})</span></label>
+    return `<div class="row" style="margin:6px 0"><label class="mut grow"><input type="checkbox" class="cat_on" data-svc="${esc(it.service)}" ${on?'checked':''}> ${esc(notifyLabel(it))} <span class="mut">(${esc(it.service)})</span></label>
       ${it.needs_chat?`<input class="cat_chat" data-svc="${esc(it.service)}" placeholder="chat ID" value="${esc(chat)}" style="width:190px">`:''}</div>`}).join('');
   $('#n_events').innerHTML=Object.keys(EVENTS).map(k=>{const e=evCfg(n,k);
-    const svc=(e.targets.length?e.targets.map(i=>(n.targets[i]||{}).service):(n.targets||[]).filter(x=>x.enabled!==false).map(x=>x.service)).filter(Boolean).join(', ')||'tutti i servizi attivi';
-    return `<div class="card" style="margin:6px 0;padding:10px"><div class="row"><div class="grow"><b>${EVENTS[k]}</b> ${e.enabled?'<span class="pill ok">attivo</span>':'<span class="pill no">off</span>'}<div class="mut">→ ${esc(svc)}</div></div>
-      <button class="ghost" onclick="toggleEvEdit('${k}')">modifica</button></div>
+    const svc=(e.targets.length?e.targets.map(i=>(n.targets[i]||{}).service):(n.targets||[]).filter(x=>x.enabled!==false).map(x=>x.service)).filter(Boolean).join(', ')||[[j:all_services]];
+    return `<div class="card" style="margin:6px 0;padding:10px"><div class="row"><div class="grow"><b>${EVENTS[k]}</b> ${e.enabled?'<span class="pill ok">[[h:enabled]]</span>':'<span class="pill no">[[h:off_badge]]</span>'}<div class="mut">→ ${esc(svc)}</div></div>
+      <button class="ghost" onclick="toggleEvEdit('${k}')">[[h:edit]]</button></div>
       <div id="ev_edit_${k}" style="display:none;margin-top:8px">
-        <label class="mut"><input type="checkbox" id="ee_on_${k}" ${e.enabled?'checked':''}> attivo</label>
-        <div style="margin-top:6px">${(n.targets||[]).map((x,i)=>`<label class="mut" style="margin-right:12px"><input type="checkbox" class="ee_t_${k}" value="${i}" ${e.targets.includes(i)?'checked':''}> ${esc(svcLabel(x.service)||('servizio '+(i+1)))}</label>`).join('')||'<span class="mut">Spunta prima i servizi sopra.</span>'}</div>
-        <div class="mut" style="margin-top:4px">Nessuna spunta = tutti i servizi attivi.</div>
-        <button class="act" style="margin-top:6px" onclick="saveEv('${k}')">Salva avviso</button>
+        <label class="mut"><input type="checkbox" id="ee_on_${k}" ${e.enabled?'checked':''}> [[h:enabled]]</label>
+        <div style="margin-top:6px">${(n.targets||[]).map((x,i)=>`<label class="mut" style="margin-right:12px"><input type="checkbox" class="ee_t_${k}" value="${i}" ${e.targets.includes(i)?'checked':''}> ${esc(svcLabel(x.service)||([[j:service_number]]+(i+1)))}</label>`).join('')||'<span class="mut">[[h:select_services_first]]</span>'}</div>
+        <div class="mut" style="margin-top:4px">[[h:none_all]]</div>
+        <button class="act" style="margin-top:6px" onclick="saveEv('${k}')">[[h:save_alert]]</button>
       </div></div>`}).join('');refreshHints()}
 function toggleEvEdit(k){const d=$('#ev_edit_'+k);d.style.display=d.style.display==='none'?'block':'none'}
 async function saveEv(k){const sel=[...document.querySelectorAll('.ee_t_'+k+':checked')].map(x=>+x.value);
   const b={notifications:{}};b.notifications[k]={enabled:$('#ee_on_'+k).checked,targets:sel};
   await j('config',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)});
-  toast('Avviso salvato');loadNotif()}
+  toast([[j:alert_saved]]);loadNotif()}
 async function saveNotif(){
   const targets=[...document.querySelectorAll('.cat_on')].filter(x=>x.checked).map(x=>{const svc=x.dataset.svc;
     const it=TARGETS_CAT.find(i=>i.service===svc)||{};let data={};
@@ -408,9 +446,9 @@ async function saveNotif(){
   const notif={targets};
   Object.keys(EVENTS).forEach(k=>{const ev=evCfg(NOTIF_CFG,k);notif[k]={enabled:ev.enabled,targets:[]}});
   await j('config',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({notifications:notif})});
-  toast('Notifiche salvate');loadNotif()}
+  toast([[j:notifications_saved]]);loadNotif()}
 async function addTarget(){tgtRow('','',true)}
-async function testNotif(){const r=await j('notify_test',{method:'POST'});toast('Test inviato ('+r.events_sent+' eventi)')}
+async function testNotif(){const r=await j('notify_test',{method:'POST'});toast([[j:test_sent]]+r.events_sent+[[j:events_count]])}
 function parsePN(v){try{if(typeof v==='string')v=JSON.parse(v||'{}');return v&&typeof v==='object'?v:{}}catch(e){return{}}}
 async function loadPlateNotif(){const plate=$('#tp_plate').value;const p=PLATES[plate];if(!p)return;
   if(!TARGETS_CAT.length){try{TARGETS_CAT=await j('notify_targets')}catch(e){}}
@@ -418,19 +456,19 @@ async function loadPlateNotif(){const plate=$('#tp_plate').value;const p=PLATES[
   const pn=parsePN(p.notify);const on=!!pn.enabled;const evs=Object.assign({action:true,noaction:false},pn.events||{});const tsel=pn.targets||[];
   $('#pn_on').checked=on;
   $('#pn_events').innerHTML=['action','noaction'].map(k=>`<label class="mut" style="margin-right:14px"><input type="checkbox" class="pn_ev" value="${k}" ${evs[k]?'checked':''}> ${EVENTS[k]}</label>`).join('');
-  $('#pn_targets').innerHTML=(n.targets||[]).map((t,i)=>({t,i})).filter(x=>x.t.enabled!==false).map(x=>`<label class="mut" style="margin-right:12px"><input type="checkbox" class="pn_t" value="${x.i}" ${tsel.includes(x.i)?'checked':''}> ${esc(svcLabel(x.t.service)||('servizio '+(x.i+1)))}</label>`).join('')||'<span class="mut">Aggiungi servizi nella scheda Notifiche.</span>';
+  $('#pn_targets').innerHTML=(n.targets||[]).map((t,i)=>({t,i})).filter(x=>x.t.enabled!==false).map(x=>`<label class="mut" style="margin-right:12px"><input type="checkbox" class="pn_t" value="${x.i}" ${tsel.includes(x.i)?'checked':''}> ${esc(svcLabel(x.t.service)||([[j:service_number]]+(x.i+1)))}</label>`).join('')||'<span class="mut">[[h:add_services]]</span>';
   togglePlateNotif()}
 function togglePlateNotif(){const on=$('#pn_on').checked;$('#pn_box').style.display=on?'block':'none';
-  $('#pn_state').textContent=on?'Stai usando avvisi dedicati a questa targa.':'Stai usando gli avvisi predefiniti della scheda Notifiche. Spunta la casella per personalizzarli.'}
+  $('#pn_state').textContent=on?[[j:personal_alerts_active]]:[[j:default_alerts_active]]}
 async function savePlateNotif(){const plate=$('#tp_plate').value;const p=PLATES[plate];if(!p)return;
   const events={};[...document.querySelectorAll('.pn_ev')].forEach(x=>events[x.value]=x.checked);
   const notify={enabled:$('#pn_on').checked,events,targets:[...document.querySelectorAll('.pn_t:checked')].map(x=>+x.value)};
   await j('plates',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...p,plate,notify})});
-  toast('Avvisi salvati per '+plate);loadPlates()}
+  toast([[j:alerts_saved]]+plate);loadPlates()}
 let CAMERAS=[];
 let ZONES=[];
 function zoneSelect(sel){const s=document.createElement('select');s.className='grow';
-  s.innerHTML='<option value="">— zona —</option>'+ZONES.map(z=>`<option value="${esc(z.entity_id)}">${esc(z.name)} (${esc(z.entity_id)})</option>`).join('');
+  s.innerHTML='<option value="">[[h:select_zone]]</option>'+ZONES.map(z=>`<option value="${esc(z.entity_id)}">${esc(z.name)} (${esc(z.entity_id)})</option>`).join('');
   if(sel)s.value=sel;return s}
 function addSeqZone(val){const d=document.createElement('div');d.className='row';d.style.margin='4px 0';
   const s=zoneSelect(val);const b=document.createElement('button');b.className='ghost danger';b.textContent='×';b.onclick=()=>d.remove();
@@ -438,10 +476,10 @@ function addSeqZone(val){const d=document.createElement('div');d.className='row'
 async function loadCams(){await ensureCountries();const c=await j('cameras');CAMERAS=c.configured||[];
   await ensureLists();
   if(!$('#c_seq_list').children.length)addSeqZone();
-  $('#c_entity').innerHTML='<option value="">— camera —</option>'+c.available.map(a=>`<option value="${esc(a.entity_id)}">${esc(a.name)} (${esc(a.entity_id)})</option>`).join('');
+  $('#c_entity').innerHTML='<option value="">[[h:select_camera]]</option>'+c.available.map(a=>`<option value="${esc(a.entity_id)}">${esc(a.name)} (${esc(a.entity_id)})</option>`).join('');
   $('#camsBody').innerHTML=c.configured.map(x=>`<tr><td><b>${esc(x.name)}</b></td><td title="${esc(x.entity_id||'')}">${esc(ename(x.entity_id)||'–')}</td><td title="${esc(x.plate_sensor||'')}">${esc(x.plate_sensor?ename(x.plate_sensor):'–')}</td><td>${esc(x.zone||'–')}</td>
   <td class="mut" title="${esc((x.scan_sequence||[]).join(' → '))}">${(x.scan_sequence||[]).map(e=>esc(ename(e))).join(' → ')||'–'}</td>
-  <td><button class="ghost" onclick="editCam('${esc(x.name)}')">modifica</button> <button class="ghost danger" onclick="delCam('${esc(x.name)}')">elimina</button></td></tr>`).join('')||'<tr><td colspan="6" class="mut">Nessuna camera</td></tr>';refreshHints()}
+  <td><button class="ghost" onclick="editCam('${esc(x.name)}')">[[h:edit]]</button> <button class="ghost danger" onclick="delCam('${esc(x.name)}')">[[h:delete]]</button></td></tr>`).join('')||'<tr><td colspan="6" class="mut">[[h:no_cameras]]</td></tr>';refreshHints()}
 function fillCam(c){
   $('#c_entity').value=c.entity_id||'';$('#c_name').value=c.name||'';$('#c_sensor').value=c.plate_sensor||'';
   $('#c_country').value=c.country||'';
@@ -452,9 +490,9 @@ function fillCam(c){
   $('#c_conds').value=(c.conditions||[]).map(x=>`${x.entity_id}=${x.state||'off'}`).join('\n');
   refreshHints()}
 function editCam(name){const c=CAMERAS.find(x=>x.name===name);if(!c)return;fillCam(c);
-  $('#c_name').scrollIntoView({behavior:'smooth',block:'center'});toast('Modifica camera '+name+': cambia i campi e salva')}
+  $('#c_name').scrollIntoView({behavior:'smooth',block:'center'});toast([[j:edit_camera]]+name+[[j:edit_camera_suffix]])}
 function onCamPick(){const eid=$('#c_entity').value;const c=CAMERAS.find(x=>x.entity_id===eid);
-  if(c){fillCam(c);toast('Camera già configurata: parametri caricati');return}
+  if(c){fillCam(c);toast([[j:camera_configured]]);return}
   $('#c_name').value=eid?ename(eid):'';$('#c_zone').value='';$('#c_sensor').value='';$('#c_country').value='';
   $('#c_seq_list').innerHTML='';addSeqZone();$('#c_seq_w').value=30;$('#c_req_ent').value='';$('#c_req_state').value='off';$('#c_conds').value='';refreshHints()}
 async function saveCamera(){const b={entity_id:$('#c_entity').value,name:$('#c_name').value,plate_sensor:$('#c_sensor').value,zone:$('#c_zone').value};
@@ -463,23 +501,24 @@ async function saveCamera(){const b={entity_id:$('#c_entity').value,name:$('#c_n
   b.require_state={entity_id:$('#c_req_ent').value.trim(),state:$('#c_req_state').value.trim()||'off'};
   b.conditions=$('#c_conds').value.split('\n').map(l=>l.trim()).filter(Boolean).map(l=>{const i=l.lastIndexOf('=');return i>0?{entity_id:l.slice(0,i).trim(),state:l.slice(i+1).trim()||'off'}:null}).filter(Boolean);
   b.country=$('#c_country').value;
-  if(!b.entity_id&&!b.name)return toast('Scegli una camera');await j('cameras',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)});loadCams();toast('Camera salvata')}
-async function delCam(n){if(!confirm('Eliminare '+n+'?'))return;await j('cameras/'+encodeURIComponent(n),{method:'DELETE'});loadCams()}
+  if(!b.entity_id&&!b.name)return toast([[j:choose_camera]]);await j('cameras',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)});loadCams();toast([[j:camera_saved]])}
+async function delCam(n){if(!confirm([[j:delete_question]]+n+'?'))return;await j('cameras/'+encodeURIComponent(n),{method:'DELETE'});loadCams()}
 async function loadReads(){const rows=await j('reads?limit=50');
   $('#readsBody').innerHTML=rows.map(r=>`<tr><td>${r.image?`<img class="thumb" src="${API}snapshot/${r.id}" onclick="big('${API}snapshot/${r.id}')">`:''}</td>
-  <td><b>${esc(r.plate)}</b></td><td>${(+r.score).toFixed(2)}</td><td>${esc(r.camera)}</td><td>${esc(r.source)}</td>
-  <td>${r.allowed?'<span class="pill ok">nota</span>':'<span class="pill no">ignota</span>'}</td><td class="mut">${esc((r.ts||'').slice(0,19).replace('T',' '))}</td></tr>`).join('')||'<tr><td colspan="7" class="mut">Nessuna lettura</td></tr>'}
+  <td><b>${esc(r.plate)}</b></td><td>${(+r.score).toFixed(2)}</td><td>${esc(r.camera)}</td><td>${esc(Object.hasOwn(SOURCE_LABELS,r.source)?SOURCE_LABELS[r.source]:r.source)}</td>
+  <td>${r.allowed?'<span class="pill ok">[[h:known]]</span>':'<span class="pill no">[[h:unknown]]</span>'}</td><td class="mut">${esc((r.ts||'').slice(0,19).replace('T',' '))}</td></tr>`).join('')||'<tr><td colspan="7" class="mut">[[h:no_reads]]</td></tr>'}
 function big(src){$('#imgBig').src=src;$('#imgDlg').showModal()}
+const COUNTRY_LABELS={it:[[j:country_it]],fr:[[j:country_fr]],de:[[j:country_de]],at:[[j:country_at]],ch:[[j:country_ch]],es:[[j:country_es]],gb:[[j:country_gb]],nl:[[j:country_nl]],be:[[j:country_be]],pt:[[j:country_pt]],pl:[[j:country_pl]],any:[[j:country_any]],custom:[[j:country_custom]]};
 let COUNTRIES={};
 async function ensureCountries(){if(Object.keys(COUNTRIES).length)return;
   try{COUNTRIES=await j('countries')}catch(e){COUNTRIES={}}fillCountrySelects()}
-function fillCountrySelects(){const opts=Object.entries(COUNTRIES).map(([k,v])=>`<option value="${esc(k)}">${esc(v.label)} (${esc(v.example||'')})</option>`).join('');
+function fillCountrySelects(){const opts=Object.entries(COUNTRIES).map(([k,v])=>`<option value="${esc(k)}">${esc(COUNTRY_LABELS[k]||v.label)} (${esc(v.example||'')})</option>`).join('');
   const cc=$('#cfg_country');if(cc){const cur=cc.value;cc.innerHTML=opts;if(cur)cc.value=cur}
-  const c2=$('#c_country');if(c2){const cur=c2.value;c2.innerHTML='<option value="">— come impostazione globale —</option>'+opts;if(cur)c2.value=cur}}
+  const c2=$('#c_country');if(c2){const cur=c2.value;c2.innerHTML='<option value="">[[h:global_default]]</option>'+opts;if(cur)c2.value=cur}}
 function onCountryChange(){const k=$('#cfg_country').value;const p=COUNTRIES[k]||{};if(p.pr)$('#cfg_region').value=p.pr;$('#cfg_regex_wrap').style.display=(k==='custom')?'':'none'}
 async function loadCfg(){const c=await j('config');
   await ensureCountries();fillCountrySelects();
-  $('#cfg_token').value='';$('#cfg_token').placeholder=c.pr_token_set?'token impostato ('+esc(c.pr_token)+')':'incolla token';
+  $('#cfg_token').value='';$('#cfg_token').placeholder=c.pr_token_set?[[j:token_set]]+esc(c.pr_token)+')':[[j:paste_token]];
   $('#cfg_country').value=c.country||c.region||'it';$('#cfg_plate_regex').value=c.plate_regex||'';$('#cfg_regex_wrap').style.display=($('#cfg_country').value==='custom')?'':'none';
   $('#cfg_region').value=c.region||'it';$('#cfg_score').value=c.score_min;$('#cfg_cooldown').value=c.cooldown_s;
   $('#cfg_budget').value=c.budget_daily;$('#cfg_retention').value=c.retention_days;
@@ -494,28 +533,28 @@ async function loadVideoCams(){await ensureLists();
     let stream=x.snapshot_stream||'';if(!stream&&x.snapshot_url&&String(x.snapshot_url).includes('src=')){try{stream=new URL(x.snapshot_url).searchParams.get('src')||''}catch(e){}}
     return `<div class="row" style="margin:6px 0" data-cam="${esc(x.name)}">
       <b style="min-width:90px">${esc(x.name)}</b>
-      <select class="vmode"><option value="go2rtc" ${mode==='go2rtc'?'selected':''}>Stream go2rtc</option><option value="ha" ${mode==='ha'?'selected':''}>Camera HA</option><option value="url" ${mode==='url'?'selected':''}>URL immagine</option></select>
-      <input class="vstream grow" list="dl_streams" placeholder="stream (es. reolink_1)" value="${esc(stream)}">
-      <input class="vurl grow" placeholder="URL immagine" value="${esc(x.snapshot_url||'')}">
-      <button class="ghost" onclick="saveVideoCam('${esc(x.name)}')">Salva camera</button></div>`}).join('')||'<span class="mut">Nessuna camera configurata.</span>';
+      <select class="vmode"><option value="go2rtc" ${mode==='go2rtc'?'selected':''}>[[h:go2rtc_stream_option]]</option><option value="ha" ${mode==='ha'?'selected':''}>[[h:ha_camera_option]]</option><option value="url" ${mode==='url'?'selected':''}>[[h:image_url]]</option></select>
+      <input class="vstream grow" list="dl_streams" placeholder="[[h:stream_example]]" value="${esc(stream)}">
+      <input class="vurl grow" placeholder="[[h:image_url]]" value="${esc(x.snapshot_url||'')}">
+      <button class="ghost" onclick="saveVideoCam('${esc(x.name)}')">[[h:save_camera]]</button></div>`}).join('')||'<span class="mut">[[h:no_configured_cameras]]</span>';
 }
 async function loadStreams(silent){const b=$('#cfg_video_base').value.trim();
   try{const r=await j('streams?base='+encodeURIComponent(b));$('#dl_streams').innerHTML=(r.streams||[]).map(s=>`<option value="${esc(s)}">`).join('');
-    if(!silent)toast('Trovati '+(r.streams||[]).length+' stream')}catch(e){if(!silent)toast('Nessuno stream trovato')}}
+    if(!silent)toast([[j:streams_found]]+(r.streams||[]).length+[[j:stream_count]])}catch(e){if(!silent)toast([[j:no_stream]])}}
 async function saveVideoCfg(){const b={video_base:$('#cfg_video_base').value.trim(),frigate_mqtt:$('#cfg_frigate_mqtt').checked};
-  await j('config',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)});toast('Video e trigger salvati')}
+  await j('config',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)});toast([[j:video_saved]])}
 async function saveVideoCam(name){const d=document.querySelector('#video_cams [data-cam="'+name+'"]');if(!d)return;
   const c=VCAMS.find(x=>x.name===name);if(!c)return;
   const body={...c,name,snapshot_mode:d.querySelector('.vmode').value,snapshot_stream:d.querySelector('.vstream').value.trim(),snapshot_url:d.querySelector('.vurl').value.trim()};
   await j('cameras',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
-  toast('Camera aggiornata');loadVideoCams()}
+  toast([[j:camera_updated]]);loadVideoCams()}
 async function saveCfg(){const b={region:$('#cfg_region').value,country:$('#cfg_country').value,plate_regex:$('#cfg_plate_regex').value.trim(),score_min:+$('#cfg_score').value,cooldown_s:+$('#cfg_cooldown').value,
   budget_daily:+$('#cfg_budget').value,retention_days:+$('#cfg_retention').value,
   ocr_engine:$('#cfg_ocr_engine').value,ocr_score_min:+$('#cfg_ocr_score').value,
   mqtt:{host:$('#cfg_mq_host').value,port:+$('#cfg_mq_port').value,user:$('#cfg_mq_user').value}};
   const tok=$('#cfg_token').value.trim();if(tok)b.pr_token=tok;
   const pass=$('#cfg_mq_pass').value;if(pass)b.mqtt.password=pass;
-  await j('config',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)});toast('Impostazioni salvate');loadHealth()}
+  await j('config',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)});toast([[j:settings_saved]]);loadHealth()}
 let LISTS_P=null;
 function ensureLists(){if(LISTS_P)return LISTS_P;LISTS_P=(async()=>{
   try{
@@ -544,20 +583,20 @@ function ensureLists(){if(LISTS_P)return LISTS_P;LISTS_P=(async()=>{
 async function loadPending(){let rows=[];try{rows=await j('pending')}catch(e){}
   $('#pendBadge').textContent=rows.length||'';
   $('#pendList').innerHTML=rows.map(r=>`<div class="card"><div class="row" style="align-items:flex-start">
-    <div>${r.image?`<img class="thumb" style="width:180px;height:110px" src="${API}snapshot/${r.id}" onclick="big('${API}snapshot/${r.id}')">`:'<span class="mut">senza immagine</span>'}</div>
+    <div>${r.image?`<img class="thumb" style="width:180px;height:110px" src="${API}snapshot/${r.id}" onclick="big('${API}snapshot/${r.id}')">`:'<span class="mut">[[h:no_image]]</span>'}</div>
     <div class="grow"><input id="pl_plate_${r.id}" value="${esc(r.plate||'')}" style="font-weight:600;font-size:16px;text-transform:uppercase">
-      <div class="mut">${esc(r.camera)} · score ${(+r.score).toFixed(2)} · ${esc((r.ts||'').slice(0,19).replace('T',' '))}</div>
+      <div class="mut">${esc(r.camera)} · [[h:score_inline]] ${(+r.score).toFixed(2)} · ${esc((r.ts||'').slice(0,19).replace('T',' '))}</div>
       <div class="row" style="margin-top:8px">
-        <input id="pl_label_${r.id}" placeholder="Etichetta (es. Golf amico)" class="grow">
-        <input id="pl_owner_${r.id}" placeholder="Proprietario" class="grow">
-        <button class="act" onclick="acceptPend(${r.id})">Aggiungi</button>
-        <button class="ghost" onclick="dismissPend(${r.id})">Ignora</button>
+        <input id="pl_label_${r.id}" placeholder="[[h:friend_car]]" class="grow">
+        <input id="pl_owner_${r.id}" placeholder="[[h:owner]]" class="grow">
+        <button class="act" onclick="acceptPend(${r.id})">[[h:add]]</button>
+        <button class="ghost" onclick="dismissPend(${r.id})">[[h:ignore]]</button>
       </div>
-    </div></div></div>`).join('')||'<div class="card mut">Nessuna targa in attesa.</div>'}
+    </div></div></div>`).join('')||'<div class="card mut">[[h:pending_empty]]</div>'}
 async function acceptPend(id){const b={plate:$('#pl_plate_'+id).value,label:$('#pl_label_'+id).value,owner:$('#pl_owner_'+id).value};
   await j('pending/'+id+'/accept',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)});
-  toast('Targa aggiunta');loadPending();loadPlates()}
-async function dismissPend(id){await j('pending/'+id+'/dismiss',{method:'POST'});toast('Ignorata');loadPending()}
+  toast([[j:plate_added]]);loadPending();loadPlates()}
+async function dismissPend(id){await j('pending/'+id+'/dismiss',{method:'POST'});toast([[j:dismissed]]);loadPending()}
 loadOverview();loadPending();ensureLists();
 const initialTab=(new URLSearchParams(location.search).get('tab')||location.hash.replace('#',''));if(initialTab)goTab(initialTab);
 setInterval(()=>{if($('#overview').classList.contains('on'))loadOverview();if($('#reads').classList.contains('on'))loadReads()},15000);

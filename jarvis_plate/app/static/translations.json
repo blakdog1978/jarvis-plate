@@ -1,0 +1,1297 @@
+{
+  "overview": {
+    "it": "Panoramica",
+    "en": "Overview",
+    "de": "Übersicht"
+  },
+  "plates": {
+    "it": "Targhe",
+    "en": "License plates",
+    "de": "Kennzeichen"
+  },
+  "cameras": {
+    "it": "Camere",
+    "en": "Cameras",
+    "de": "Kameras"
+  },
+  "reads": {
+    "it": "Letture",
+    "en": "Read history",
+    "de": "Erkennungsverlauf"
+  },
+  "pending": {
+    "it": "Da confermare",
+    "en": "Pending review",
+    "de": "Zu bestätigen"
+  },
+  "notify": {
+    "it": "Notifiche",
+    "en": "Notifications",
+    "de": "Benachrichtigungen"
+  },
+  "settings": {
+    "it": "Impostazioni",
+    "en": "Settings",
+    "de": "Einstellungen"
+  },
+  "how": {
+    "it": "Come funziona",
+    "en": "How it works",
+    "de": "So funktioniert es"
+  },
+  "how_text": {
+    "it": "1) L'auto attraversa le zone configurate · 2) l'app legge la targa · 3) se è nota esegue le sue azioni (cancello/garage) e notifica. Le targhe sconosciute finiscono in \"Da confermare\".",
+    "en": "1) The vehicle passes through the configured zones · 2) the app reads the plate · 3) if it is known, the app performs its actions (gate/garage) and sends a notification. Unknown plates appear under Pending review.",
+    "de": "1) Das Fahrzeug durchfährt die eingerichteten Zonen · 2) die App liest das Kennzeichen · 3) bei bekannten Kennzeichen führt sie die hinterlegten Aktionen (Tor/Garage) aus und benachrichtigt. Unbekannte Kennzeichen erscheinen unter Zu bestätigen."
+  },
+  "today": {
+    "it": "Letture oggi",
+    "en": "Reads today",
+    "de": "Erkennungen heute"
+  },
+  "unknown_today": {
+    "it": "Non riconosciute oggi",
+    "en": "Unknown today",
+    "de": "Unbekannt heute"
+  },
+  "whitelist_count": {
+    "it": "Targhe in whitelist",
+    "en": "Allowlisted plates",
+    "de": "Kennzeichen auf Freigabeliste"
+  },
+  "total": {
+    "it": "Letture totali",
+    "en": "Total reads",
+    "de": "Erkennungen insgesamt"
+  },
+  "last": {
+    "it": "Ultima lettura",
+    "en": "Last read",
+    "de": "Letzte Erkennung"
+  },
+  "open_gate": {
+    "it": "Apri cancello",
+    "en": "Open gate",
+    "de": "Tor öffnen"
+  },
+  "plates_help": {
+    "it": "Qui gestisci le auto: targhe note, azioni da eseguire (cancello/garage), apertura automatica e condizioni.",
+    "en": "Manage vehicles: known plates, actions (gate/garage), automatic opening and conditions.",
+    "de": "Verwalte Fahrzeuge: bekannte Kennzeichen, Aktionen (Tor/Garage), automatische Öffnung und Bedingungen."
+  },
+  "plate": {
+    "it": "Targa",
+    "en": "License plate",
+    "de": "Kennzeichen"
+  },
+  "label_example": {
+    "it": "Etichetta (es. Auto famiglia)",
+    "en": "Label (e.g. Family car)",
+    "de": "Bezeichnung (z. B. Familienauto)"
+  },
+  "owner": {
+    "it": "Proprietario",
+    "en": "Owner",
+    "de": "Halter"
+  },
+  "valid_until": {
+    "it": "Valida fino al",
+    "en": "Valid until",
+    "de": "Gültig bis"
+  },
+  "allowed_lower": {
+    "it": "autorizzata",
+    "en": "allowed",
+    "de": "freigegeben"
+  },
+  "save": {
+    "it": "Salva",
+    "en": "Save",
+    "de": "Speichern"
+  },
+  "valid_help": {
+    "it": "Targhe convalidità vuota = permanente. Il match è tollerante a 2 caratteri.",
+    "en": "Plates without an expiry date are permanent. Matching tolerates two character differences.",
+    "de": "Kennzeichen ohne Ablaufdatum gelten dauerhaft. Der Abgleich toleriert zwei Zeichen Abweichung."
+  },
+  "label": {
+    "it": "Etichetta",
+    "en": "Label",
+    "de": "Bezeichnung"
+  },
+  "valid_to": {
+    "it": "Valida fino",
+    "en": "Valid until",
+    "de": "Gültig bis"
+  },
+  "allowed": {
+    "it": "Autorizzata",
+    "en": "Allowed",
+    "de": "Freigegeben"
+  },
+  "auto": {
+    "it": "Auto",
+    "en": "Auto-open",
+    "de": "Autom. Öffnung"
+  },
+  "auto_window": {
+    "it": "Auto dal / al",
+    "en": "Auto-open from / to",
+    "de": "Autom. Öffnung von / bis"
+  },
+  "actions": {
+    "it": "Azioni",
+    "en": "Actions",
+    "de": "Aktionen"
+  },
+  "plate_actions": {
+    "it": "Per targa: azioni e avvisi",
+    "en": "Per plate: actions and alerts",
+    "de": "Je Kennzeichen: Aktionen und Hinweise"
+  },
+  "add_action": {
+    "it": "+ azione",
+    "en": "+ action",
+    "de": "+ Aktion"
+  },
+  "save_actions": {
+    "it": "Salva azioni",
+    "en": "Save actions",
+    "de": "Aktionen speichern"
+  },
+  "choose_service": {
+    "it": "Scegli il servizio (es.",
+    "en": "Choose a service (e.g.",
+    "de": "Wähle einen Dienst (z. B."
+  },
+  "turn_switch_on": {
+    "it": "Accendi interruttore",
+    "en": "Turn on switch",
+    "de": "Schalter einschalten"
+  },
+  "service_help": {
+    "it": ") e l'entità: nel menu compare il nome leggibile, con l'ID in secondo piano. Esecuzione solo per targhe autorizzate, con cooldown.",
+    "en": ") and the entity: the menu shows the friendly name alongside the ID. Actions run only for allowed plates, subject to cooldown.",
+    "de": ") und die Entität: Im Menü steht der Anzeigename neben der ID. Aktionen werden nur bei freigegebenen Kennzeichen und unter Einhaltung der Wartezeit ausgeführt."
+  },
+  "auto_conditions": {
+    "it": "Condizioni per l'apertura automatica",
+    "en": "Automatic opening conditions",
+    "de": "Bedingungen für automatische Öffnung"
+  },
+  "add_condition": {
+    "it": "+ condizione",
+    "en": "+ condition",
+    "de": "+ Bedingung"
+  },
+  "save_conditions": {
+    "it": "Salva condizioni",
+    "en": "Save conditions",
+    "de": "Bedingungen speichern"
+  },
+  "all_conditions": {
+    "it": "Tutte devono essere vere. Se vuoto, vale la condizione globale di \"Apertura automatica\".",
+    "en": "All must be true. If empty, the global automatic opening condition applies.",
+    "de": "Alle Bedingungen müssen erfüllt sein. Ohne Einträge gilt die globale Bedingung für die automatische Öffnung."
+  },
+  "plate_alerts": {
+    "it": "Avvisi per questa targa",
+    "en": "Alerts for this plate",
+    "de": "Hinweise für dieses Kennzeichen"
+  },
+  "custom_alerts": {
+    "it": "usa avvisi personalizzati per questa targa",
+    "en": "use custom alerts for this plate",
+    "de": "individuelle Hinweise für dieses Kennzeichen verwenden"
+  },
+  "save_alerts": {
+    "it": "Salva avvisi",
+    "en": "Save alerts",
+    "de": "Hinweise speichern"
+  },
+  "opening_alerts": {
+    "it": "Avvisi sull'apertura automatica",
+    "en": "Automatic opening alerts",
+    "de": "Hinweise zur automatischen Öffnung"
+  },
+  "which_services": {
+    "it": "Su quali servizi",
+    "en": "Notification services",
+    "de": "Benachrichtigungsdienste"
+  },
+  "available_channels": {
+    "it": "I canali disponibili sono quelli attivi nella scheda Notifiche. Nessuna spunta = tutti.",
+    "en": "Available channels are those enabled in Notifications. None selected = all.",
+    "de": "Verfügbar sind die unter Benachrichtigungen aktivierten Kanäle. Keine Auswahl = alle."
+  },
+  "auto_open": {
+    "it": "Apertura automatica",
+    "en": "Automatic opening",
+    "de": "Automatische Öffnung"
+  },
+  "auto_enabled": {
+    "it": "Apertura automatica attiva",
+    "en": "Automatic opening enabled",
+    "de": "Automatische Öffnung aktiv"
+  },
+  "enable_all": {
+    "it": "Abilita auto per tutte",
+    "en": "Enable auto-open for all",
+    "de": "Autom. Öffnung für alle aktivieren"
+  },
+  "disable_all": {
+    "it": "Disabilita auto per tutte",
+    "en": "Disable auto-open for all",
+    "de": "Autom. Öffnung für alle deaktivieren"
+  },
+  "from": {
+    "it": "dalle",
+    "en": "from",
+    "de": "von"
+  },
+  "to": {
+    "it": "alle",
+    "en": "to",
+    "de": "bis"
+  },
+  "condition_optional": {
+    "it": "condizione (entità opz.)",
+    "en": "condition (optional entity)",
+    "de": "Bedingung (optionale Entität)"
+  },
+  "needed_state": {
+    "it": "stato richiesto",
+    "en": "required state",
+    "de": "erforderlicher Zustand"
+  },
+  "pause_help": {
+    "it": "\"Sospendi\" = nessuna apertura automatica (per esempio quando vuole gestire a mano). Per una festa con molti ospiti, di norma si",
+    "en": "Pausing disables automatic opening (for example, for manual control). For a party with many guests, you would normally",
+    "de": "Aussetzen deaktiviert die automatische Öffnung (z. B. zur manuellen Bedienung). Bei einer Feier mit vielen Gästen würde man den"
+  },
+  "pause": {
+    "it": "sospende",
+    "en": "pause",
+    "de": "Automatikbetrieb aussetzen"
+  },
+  "pause_end": {
+    "it": "l'automatismo e si tiene il cancello aperto. Il master è anche lo switch HA",
+    "en": "automatic opening and keep the gate open. The master control is also the HA switch",
+    "de": "und das Tor offen lassen. Die Hauptsteuerung ist auch als HA-Schalter verfügbar:"
+  },
+  "gate_command": {
+    "it": "Comando cancello",
+    "en": "Gate command",
+    "de": "Torbefehl"
+  },
+  "service_example": {
+    "it": "servizio (es. switch.turn_on)",
+    "en": "service (e.g. switch.turn_on)",
+    "de": "Dienst (z. B. switch.turn_on)"
+  },
+  "gate_entity": {
+    "it": "entità (es. accendi cancello)",
+    "en": "entity (e.g. gate switch)",
+    "de": "Entität (z. B. Torschalter)"
+  },
+  "gate_help": {
+    "it": "Usato dal pulsante \"Apri cancello\" in Panoramica. Le azioni delle singole targhe restano indipendenti.",
+    "en": "Used by the Open gate button in Overview. Individual plate actions remain independent.",
+    "de": "Wird von der Schaltfläche Tor öffnen in der Übersicht verwendet. Die Aktionen der einzelnen Kennzeichen bleiben unabhängig."
+  },
+  "camera_help": {
+    "it": "Telecamere usate per leggere le targhe. Per la camera del cancello: si legge quando l'auto entra nella zona",
+    "en": "Cameras used to read license plates. For the gate camera, a read starts when a vehicle enters the zone",
+    "de": "Kameras zur Kennzeichenerkennung. Bei der Torkamera startet die Erkennung, wenn ein Fahrzeug die Zone"
+  },
+  "camera_help_end": {
+    "it": "e solo se l'entità di direzione ha lo stato indicato (es. cancello chiuso = ingresso).",
+    "en": "and only if the direction entity has the specified state (e.g. gate closed = entry).",
+    "de": "betritt und die Richtungsentität den angegebenen Zustand hat (z. B. Tor geschlossen = Einfahrt)."
+  },
+  "test_read": {
+    "it": "Prova lettura",
+    "en": "Test recognition",
+    "de": "Erkennung testen"
+  },
+  "scan_now": {
+    "it": "Scansiona ora",
+    "en": "Scan now",
+    "de": "Jetzt scannen"
+  },
+  "scan_help": {
+    "it": "Strumento di test: scatta e legge subito dalla camera scelta.",
+    "en": "Test tool: captures an image and reads it immediately from the selected camera.",
+    "de": "Testwerkzeug: Erstellt sofort ein Bild der gewählten Kamera und wertet es aus."
+  },
+  "camera_name": {
+    "it": "Nome camera",
+    "en": "Camera name",
+    "de": "Kameraname"
+  },
+  "zone_example": {
+    "it": "Zona (es. cancello)",
+    "en": "Zone (e.g. gate)",
+    "de": "Zone (z. B. Tor)"
+  },
+  "add_update": {
+    "it": "Aggiungi / aggiorna",
+    "en": "Add / update",
+    "de": "Hinzufügen / aktualisieren"
+  },
+  "only_if": {
+    "it": "Solo se (entità di direzione, opz.)",
+    "en": "Only if (optional direction entity)",
+    "de": "Nur wenn (optionale Richtungsentität)"
+  },
+  "gate_sensor": {
+    "it": "es. sensore cancello",
+    "en": "e.g. gate sensor",
+    "de": "z. B. Torsensor"
+  },
+  "required_state": {
+    "it": "Stato richiesto",
+    "en": "Required state",
+    "de": "Erforderlicher Zustand"
+  },
+  "advanced": {
+    "it": "Opzioni avanzate (sensore targa, entità di trigger)",
+    "en": "Advanced options (plate sensor, trigger entities)",
+    "de": "Erweiterte Optionen (Kennzeichensensor, Auslöser)"
+  },
+  "country": {
+    "it": "Paese targa (formato)",
+    "en": "Plate country (format)",
+    "de": "Kennzeichenland (Format)"
+  },
+  "global_default": {
+    "it": "— come impostazione globale —",
+    "en": "— use global setting —",
+    "de": "— globale Einstellung verwenden —"
+  },
+  "extra_conditions": {
+    "it": "Condizioni aggiuntive (tutte vere, una per riga: entity_id=stato)",
+    "en": "Additional conditions (all true, one per line: entity_id=state)",
+    "de": "Zusätzliche Bedingungen (alle erfüllt, eine je Zeile: entity_id=Zustand)"
+  },
+  "local_plate_sensor": {
+    "it": "Sensore targa locale (opz.)",
+    "en": "Local plate sensor (optional)",
+    "de": "Lokaler Kennzeichensensor (optional)"
+  },
+  "trigger_entity": {
+    "it": "Entità che fa scattare la lettura (zona di ingresso)",
+    "en": "Entity that triggers recognition (entry zone)",
+    "de": "Auslöser für die Erkennung (Eingangszone)"
+  },
+  "window": {
+    "it": "Finestra (s)",
+    "en": "Window (s)",
+    "de": "Zeitfenster (s)"
+  },
+  "add_entity": {
+    "it": "+ entità",
+    "en": "+ entity",
+    "de": "+ Entität"
+  },
+  "name": {
+    "it": "Nome",
+    "en": "Name",
+    "de": "Name"
+  },
+  "camera": {
+    "it": "Camera",
+    "en": "Camera",
+    "de": "Kamera"
+  },
+  "plate_sensor": {
+    "it": "Sensore targa",
+    "en": "Plate sensor",
+    "de": "Kennzeichensensor"
+  },
+  "zone": {
+    "it": "Zona",
+    "en": "Zone",
+    "de": "Zone"
+  },
+  "read_trigger": {
+    "it": "Trigger lettura",
+    "en": "Read trigger",
+    "de": "Erkennungsauslöser"
+  },
+  "history_help": {
+    "it": "Storico delle letture con immagine, punteggio e fonte (cloud o locale).",
+    "en": "History of reads with image, confidence and source (cloud or local).",
+    "de": "Erkennungsverlauf mit Bild, Konfidenz und Quelle (Cloud oder lokal)."
+  },
+  "refresh": {
+    "it": "Aggiorna",
+    "en": "Refresh",
+    "de": "Aktualisieren"
+  },
+  "last_50": {
+    "it": "ultime 50",
+    "en": "latest 50",
+    "de": "letzte 50"
+  },
+  "photo": {
+    "it": "Foto",
+    "en": "Photo",
+    "de": "Foto"
+  },
+  "confidence": {
+    "it": "Score",
+    "en": "Confidence",
+    "de": "Konfidenz"
+  },
+  "source": {
+    "it": "Fonte",
+    "en": "Source",
+    "de": "Quelle"
+  },
+  "result": {
+    "it": "Esito",
+    "en": "Result",
+    "de": "Ergebnis"
+  },
+  "when": {
+    "it": "Quando",
+    "en": "When",
+    "de": "Zeitpunkt"
+  },
+  "unknown_pending": {
+    "it": "Targhe sconosciute da confermare",
+    "en": "Unknown plates pending review",
+    "de": "Unbekannte Kennzeichen zur Bestätigung"
+  },
+  "pending_help": {
+    "it": "Aggiungile alla whitelist, con l'immagine dello scatto. Se rifiuti, restano solo nello storico.",
+    "en": "Add them to the allowlist using the captured image. If dismissed, they remain only in the history.",
+    "de": "Füge sie anhand des aufgenommenen Bildes zur Freigabeliste hinzu. Beim Ignorieren bleiben sie nur im Verlauf."
+  },
+  "defaults_for": {
+    "it": "Impostazioni predefinite per",
+    "en": "Default settings for",
+    "de": "Standardeinstellungen für"
+  },
+  "all_plates": {
+    "it": "tutte le targhe",
+    "en": "all plates",
+    "de": "alle Kennzeichen"
+  },
+  "customize_help": {
+    "it": ". Se una singola targa deve essere diversa, attiva la personalizzazione in",
+    "en": ". To override settings for a plate, enable customization under",
+    "de": ". Um Einstellungen für ein Kennzeichen zu überschreiben, aktiviere die Anpassung unter"
+  },
+  "plate_alert_path": {
+    "it": "Targhe → Per targa: azioni e avvisi → Avvisi per questa targa",
+    "en": "License plates → Per plate: actions and alerts → Alerts for this plate",
+    "de": "Kennzeichen → Je Kennzeichen: Aktionen und Hinweise → Hinweise für dieses Kennzeichen"
+  },
+  "notify_events": {
+    "it": "Eventi da notificare",
+    "en": "Events to notify",
+    "de": "Benachrichtigungsereignisse"
+  },
+  "notify_defaults": {
+    "it": "Valori predefiniti per tutte le targhe (salvo personalizzazioni in Targhe).",
+    "en": "Defaults for all plates unless overridden in License plates.",
+    "de": "Standard für alle Kennzeichen, sofern unter Kennzeichen nicht abweichend eingestellt."
+  },
+  "notify_services": {
+    "it": "Servizi di notifica disponibili (quelli già configurati in HA)",
+    "en": "Available notification services (configured in HA)",
+    "de": "Verfügbare Benachrichtigungsdienste (in HA eingerichtet)"
+  },
+  "save_notify": {
+    "it": "Salva notifiche",
+    "en": "Save notifications",
+    "de": "Benachrichtigungen speichern"
+  },
+  "send_test": {
+    "it": "Invia test",
+    "en": "Send test",
+    "de": "Test senden"
+  },
+  "notify_help": {
+    "it": "Spunta i servizi da usare: app mobile, Telegram (con chat ID), notifica persistente in HA, Alexa, ecc. Tutti i servizi sono quelli realmente presenti in Home Assistant.",
+    "en": "Select the services to use: mobile app, Telegram (with chat ID), persistent HA notification, Alexa, etc. All services are available in Home Assistant.",
+    "de": "Wähle die Dienste: mobile App, Telegram (mit Chat-ID), dauerhafte HA-Benachrichtigung, Alexa usw. Alle Dienste sind in Home Assistant vorhanden."
+  },
+  "general_settings": {
+    "it": "Impostazioni generali",
+    "en": "General settings",
+    "de": "Allgemeine Einstellungen"
+  },
+  "settings_help": {
+    "it": "Token e parametri di lettura, retention e collegamento MQTT. Le notifiche si configurano nella scheda",
+    "en": "Token, recognition settings, retention and MQTT connection. Set up notifications in the",
+    "de": "Token, Erkennungseinstellungen, Aufbewahrung und MQTT-Verbindung. Benachrichtigungen werden eingerichtet unter"
+  },
+  "gate_tab": {
+    "it": "; il cancello nella scheda",
+    "en": "; configure the gate in",
+    "de": "; das Tor unter"
+  },
+  "gate_path": {
+    "it": "Targhe → Apertura automatica",
+    "en": "License plates → Automatic opening",
+    "de": "Kennzeichen → Automatische Öffnung"
+  },
+  "pr_token": {
+    "it": "Token Plate Recognizer",
+    "en": "Plate Recognizer token",
+    "de": "Plate Recognizer-Token"
+  },
+  "paste_token": {
+    "it": "incolla token",
+    "en": "paste token",
+    "de": "Token einfügen"
+  },
+  "pr_region": {
+    "it": "Regioni Plate Recognizer (es. it,fr)",
+    "en": "Plate Recognizer regions (e.g. it,fr)",
+    "de": "Plate Recognizer-Regionen (z. B. it,fr)"
+  },
+  "regex": {
+    "it": "Regex personalizzata (A-Z0-9, senza ^$)",
+    "en": "Custom regex (A-Z0-9, without ^$)",
+    "de": "Eigener Regex (A-Z0-9, ohne ^$)"
+  },
+  "regex_example": {
+    "it": "es. [A-Z]{2}[0-9]{3}[A-Z]{2}",
+    "en": "e.g. [A-Z]{2}[0-9]{3}[A-Z]{2}",
+    "de": "z. B. [A-Z]{2}[0-9]{3}[A-Z]{2}"
+  },
+  "min_score": {
+    "it": "Score minimo",
+    "en": "Minimum confidence",
+    "de": "Mindestkonfidenz"
+  },
+  "cooldown": {
+    "it": "Cooldown (s)",
+    "en": "Cooldown (s)",
+    "de": "Wartezeit (s)"
+  },
+  "budget": {
+    "it": "Budget chiamate/giorno",
+    "en": "Daily request limit",
+    "de": "Anfragelimit pro Tag"
+  },
+  "retention": {
+    "it": "Retention giorni",
+    "en": "Retention (days)",
+    "de": "Aufbewahrung (Tage)"
+  },
+  "ocr_engine": {
+    "it": "Motore OCR",
+    "en": "OCR engine",
+    "de": "OCR-Verfahren"
+  },
+  "hybrid": {
+    "it": "Locale + fallback cloud",
+    "en": "Local + cloud fallback",
+    "de": "Lokal + Cloud als Rückfall"
+  },
+  "local": {
+    "it": "Solo locale (RapidOCR)",
+    "en": "Local only (RapidOCR)",
+    "de": "Nur lokal (RapidOCR)"
+  },
+  "local_confidence": {
+    "it": "Confidenza minima OCR locale",
+    "en": "Minimum local OCR confidence",
+    "de": "Mindestkonfidenz der lokalen OCR"
+  },
+  "mqtt_port": {
+    "it": "MQTT porta",
+    "en": "MQTT port",
+    "de": "MQTT-Port"
+  },
+  "mqtt_user": {
+    "it": "MQTT utente",
+    "en": "MQTT user",
+    "de": "MQTT-Benutzer"
+  },
+  "mqtt_password": {
+    "it": "MQTT password",
+    "en": "MQTT password",
+    "de": "MQTT-Passwort"
+  },
+  "save_settings": {
+    "it": "Salva impostazioni",
+    "en": "Save settings",
+    "de": "Einstellungen speichern"
+  },
+  "video_trigger": {
+    "it": "Video e trigger",
+    "en": "Video and triggers",
+    "de": "Video und Auslöser"
+  },
+  "go2rtc_example": {
+    "it": "go2rtc (es. http://go2rtc.local:1984)",
+    "en": "go2rtc (e.g. http://go2rtc.local:1984)",
+    "de": "go2rtc (z. B. http://go2rtc.local:1984)"
+  },
+  "load_streams": {
+    "it": "Carica stream",
+    "en": "Load streams",
+    "de": "Streams laden"
+  },
+  "frigate_events": {
+    "it": "usa eventi Frigate (MQTT)",
+    "en": "use Frigate events (MQTT)",
+    "de": "Frigate-Ereignisse nutzen (MQTT)"
+  },
+  "per_camera": {
+    "it": "Per ogni camera:",
+    "en": "For each camera:",
+    "de": "Für jede Kamera:"
+  },
+  "quality": {
+    "it": "(alta qualità, es. reolink_1),",
+    "en": "(high quality, e.g. reolink_1),",
+    "de": "(hohe Qualität, z. B. reolink_1),"
+  },
+  "ha_camera": {
+    "it": "camera Home Assistant",
+    "en": "Home Assistant camera",
+    "de": "Home Assistant-Kamera"
+  },
+  "snapshot_or": {
+    "it": "(snapshot 640x360) o",
+    "en": "(snapshot 640x360) or",
+    "de": "(Schnappschuss 640x360) oder"
+  },
+  "image_url": {
+    "it": "URL immagine",
+    "en": "Image URL",
+    "de": "Bild-URL"
+  },
+  "custom_image": {
+    "it": "personalizzato. Senza Frigate basta \"Camera HA\".",
+    "en": "with a custom URL. Without Frigate, the HA camera option is sufficient.",
+    "de": "mit eigener Adresse. Ohne Frigate genügt die Option HA-Kamera."
+  },
+  "ha_ok": {
+    "it": "HA ok",
+    "en": "HA OK",
+    "de": "HA OK"
+  },
+  "ha_error": {
+    "it": "HA ko",
+    "en": "HA unavailable",
+    "de": "HA nicht erreichbar"
+  },
+  "mqtt_ok": {
+    "it": "MQTT ok",
+    "en": "MQTT OK",
+    "de": "MQTT OK"
+  },
+  "mqtt_off": {
+    "it": "MQTT off",
+    "en": "MQTT off",
+    "de": "MQTT aus"
+  },
+  "token_ok": {
+    "it": "token ok",
+    "en": "token set",
+    "de": "Token gesetzt"
+  },
+  "no_token": {
+    "it": "no token",
+    "en": "no token",
+    "de": "kein Token"
+  },
+  "offline": {
+    "it": "offline",
+    "en": "offline",
+    "de": "offline"
+  },
+  "scanning": {
+    "it": "Scansione…",
+    "en": "Scanning…",
+    "de": "Erkennung läuft…"
+  },
+  "no_plate": {
+    "it": "Nessuna targa",
+    "en": "No plate",
+    "de": "Kein Kennzeichen"
+  },
+  "read_error": {
+    "it": "Errore: ",
+    "en": "Error: ",
+    "de": "Fehler: "
+  },
+  "gate_opened": {
+    "it": "Cancello aperto",
+    "en": "Gate opened",
+    "de": "Tor geöffnet"
+  },
+  "error": {
+    "it": "Errore",
+    "en": "Error",
+    "de": "Fehler"
+  },
+  "master_off": {
+    "it": "🔴 Master spento: nessuna apertura automatica.",
+    "en": "🔴 Master off: no automatic opening.",
+    "de": "🔴 Hauptschalter aus: keine automatische Öffnung."
+  },
+  "outside_window": {
+    "it": "⏸️ Fuori dalla finestra oraria: ora non apre automaticamente.",
+    "en": "⏸️ Outside the time window: will not open automatically now.",
+    "de": "⏸️ Außerhalb des Zeitfensters: derzeit keine automatische Öffnung."
+  },
+  "auto_active": {
+    "it": "🟢 Apertura automatica operativa ora.",
+    "en": "🟢 Automatic opening currently active.",
+    "de": "🟢 Automatische Öffnung derzeit aktiv."
+  },
+  "condition_label": {
+    "it": " Condizione: ",
+    "en": " Condition: ",
+    "de": " Bedingung: "
+  },
+  "plate_saved": {
+    "it": "Targa salvata",
+    "en": "Plate saved",
+    "de": "Kennzeichen gespeichert"
+  },
+  "delete_question": {
+    "it": "Eliminare ",
+    "en": "Delete ",
+    "de": "Löschen: "
+  },
+  "conditions_saved": {
+    "it": "Condizioni salvate per ",
+    "en": "Conditions saved for ",
+    "de": "Bedingungen gespeichert für "
+  },
+  "edit_actions": {
+    "it": "Modifica azioni per ",
+    "en": "Edit actions for ",
+    "de": "Aktionen bearbeiten für "
+  },
+  "auto_on": {
+    "it": "Auto attiva",
+    "en": "Auto-open enabled",
+    "de": "Automatische Öffnung aktiviert"
+  },
+  "auto_off": {
+    "it": "Auto disattiva",
+    "en": "Auto-open disabled",
+    "de": "Automatische Öffnung deaktiviert"
+  },
+  "for_plate": {
+    "it": " per ",
+    "en": " for ",
+    "de": " für "
+  },
+  "not_allowed": {
+    "it": "Non autorizzata",
+    "en": "Not allowed",
+    "de": "Nicht freigegeben"
+  },
+  "auto_window_saved": {
+    "it": "Finestra auto salvata per ",
+    "en": "Auto-open window saved for ",
+    "de": "Zeitfenster gespeichert für "
+  },
+  "enable_all_confirm": {
+    "it": "Attivare l'apertura automatica per TUTTE le targhe?",
+    "en": "Enable automatic opening for ALL plates?",
+    "de": "Automatische Öffnung für ALLE Kennzeichen aktivieren?"
+  },
+  "disable_all_confirm": {
+    "it": "Sospendere l'apertura automatica per TUTTE le targhe?",
+    "en": "Suspend automatic opening for ALL plates?",
+    "de": "Automatische Öffnung für ALLE Kennzeichen aussetzen?"
+  },
+  "enabled_count": {
+    "it": "Attivate",
+    "en": "Enabled",
+    "de": "Aktiviert:"
+  },
+  "disabled_count": {
+    "it": "Disattivate",
+    "en": "Disabled",
+    "de": "Deaktiviert:"
+  },
+  "plate_count": {
+    "it": " targhe",
+    "en": " plates",
+    "de": " Kennzeichen"
+  },
+  "auto_updated": {
+    "it": "Apertura automatica aggiornata",
+    "en": "Automatic opening updated",
+    "de": "Automatische Öffnung aktualisiert"
+  },
+  "gate_updated": {
+    "it": "Comando cancello aggiornato",
+    "en": "Gate command updated",
+    "de": "Torbefehl aktualisiert"
+  },
+  "choose_plate": {
+    "it": "Scegli una targa",
+    "en": "Choose a plate",
+    "de": "Kennzeichen auswählen"
+  },
+  "actions_saved": {
+    "it": "Azioni salvate per ",
+    "en": "Actions saved for ",
+    "de": "Aktionen gespeichert für "
+  },
+  "known_event": {
+    "it": "Targhe conosciute",
+    "en": "Known plates",
+    "de": "Bekannte Kennzeichen"
+  },
+  "unknown_event": {
+    "it": "Targhe sconosciute",
+    "en": "Unknown plates",
+    "de": "Unbekannte Kennzeichen"
+  },
+  "action_event": {
+    "it": "Apertura automatica eseguita",
+    "en": "Automatic opening performed",
+    "de": "Automatische Öffnung ausgeführt"
+  },
+  "noaction_event": {
+    "it": "Apertura automatica non eseguita",
+    "en": "Automatic opening not performed",
+    "de": "Automatische Öffnung nicht ausgeführt"
+  },
+  "all_services": {
+    "it": "tutti i servizi attivi",
+    "en": "all enabled services",
+    "de": "alle aktiven Dienste"
+  },
+  "service_number": {
+    "it": "servizio ",
+    "en": "service ",
+    "de": "Dienst "
+  },
+  "alert_saved": {
+    "it": "Avviso salvato",
+    "en": "Alert saved",
+    "de": "Hinweis gespeichert"
+  },
+  "notifications_saved": {
+    "it": "Notifiche salvate",
+    "en": "Notifications saved",
+    "de": "Benachrichtigungen gespeichert"
+  },
+  "test_sent": {
+    "it": "Test inviato (",
+    "en": "Test sent (",
+    "de": "Test gesendet ("
+  },
+  "events_count": {
+    "it": " eventi)",
+    "en": " events)",
+    "de": " Ereignisse)"
+  },
+  "personal_alerts_active": {
+    "it": "Stai usando avvisi dedicati a questa targa.",
+    "en": "Custom alerts are enabled for this plate.",
+    "de": "Individuelle Hinweise für dieses Kennzeichen sind aktiv."
+  },
+  "default_alerts_active": {
+    "it": "Stai usando gli avvisi predefiniti della scheda Notifiche. Spunta la casella per personalizzarli.",
+    "en": "The default alerts from Notifications are in use. Select the checkbox to customize them.",
+    "de": "Die Standardhinweise aus Benachrichtigungen werden verwendet. Setze das Häkchen, um sie anzupassen."
+  },
+  "alerts_saved": {
+    "it": "Avvisi salvati per ",
+    "en": "Alerts saved for ",
+    "de": "Hinweise gespeichert für "
+  },
+  "edit_camera": {
+    "it": "Modifica camera ",
+    "en": "Edit camera ",
+    "de": "Kamera bearbeiten: "
+  },
+  "edit_camera_suffix": {
+    "it": ": cambia i campi e salva",
+    "en": ": change the fields and save",
+    "de": " – Felder ändern und speichern"
+  },
+  "camera_configured": {
+    "it": "Camera già configurata: parametri caricati",
+    "en": "Camera already configured: settings loaded",
+    "de": "Kamera bereits eingerichtet: Einstellungen geladen"
+  },
+  "choose_camera": {
+    "it": "Scegli una camera",
+    "en": "Choose a camera",
+    "de": "Kamera auswählen"
+  },
+  "camera_saved": {
+    "it": "Camera salvata",
+    "en": "Camera saved",
+    "de": "Kamera gespeichert"
+  },
+  "token_set": {
+    "it": "token impostato (",
+    "en": "token set (",
+    "de": "Token gesetzt ("
+  },
+  "streams_found": {
+    "it": "Trovati ",
+    "en": "Found ",
+    "de": "Gefunden: "
+  },
+  "stream_count": {
+    "it": " stream",
+    "en": " streams",
+    "de": " Streams"
+  },
+  "no_stream": {
+    "it": "Nessuno stream trovato",
+    "en": "No streams found",
+    "de": "Keine Streams gefunden"
+  },
+  "video_saved": {
+    "it": "Video e trigger salvati",
+    "en": "Video and triggers saved",
+    "de": "Video und Auslöser gespeichert"
+  },
+  "camera_updated": {
+    "it": "Camera aggiornata",
+    "en": "Camera updated",
+    "de": "Kamera aktualisiert"
+  },
+  "settings_saved": {
+    "it": "Impostazioni salvate",
+    "en": "Settings saved",
+    "de": "Einstellungen gespeichert"
+  },
+  "plate_added": {
+    "it": "Targa aggiunta",
+    "en": "Plate added",
+    "de": "Kennzeichen hinzugefügt"
+  },
+  "dismissed": {
+    "it": "Ignorata",
+    "en": "Dismissed",
+    "de": "Ignoriert"
+  },
+  "delete": {
+    "it": "elimina",
+    "en": "Delete",
+    "de": "Löschen"
+  },
+  "edit": {
+    "it": "modifica",
+    "en": "Edit",
+    "de": "Bearbeiten"
+  },
+  "entity_dark": {
+    "it": "entità (es. Fuori buio)",
+    "en": "entity (e.g. Outside dark)",
+    "de": "Entität (z. B. draußen dunkel)"
+  },
+  "entity_name": {
+    "it": "entità (scrivi il nome o l'ID)",
+    "en": "entity (enter name or ID)",
+    "de": "Entität (Name oder ID eingeben)"
+  },
+  "telegram_service": {
+    "it": "servizio (es. telegram_bot.send_message)",
+    "en": "service (e.g. telegram_bot.send_message)",
+    "de": "Dienst (z. B. telegram_bot.send_message)"
+  },
+  "json_data": {
+    "it": "dati JSON (es. {\"target\": [\"123456789\"]})",
+    "en": "JSON data (e.g. {\"target\": [\"123456789\"]})",
+    "de": "JSON-Daten (z. B. {\"target\": [\"123456789\"]})"
+  },
+  "enabled": {
+    "it": "attivo",
+    "en": "active",
+    "de": "aktiv"
+  },
+  "select_services_first": {
+    "it": "Spunta prima i servizi sopra.",
+    "en": "Select the services above first.",
+    "de": "Wähle zuerst oben die Dienste aus."
+  },
+  "none_all": {
+    "it": "Nessuna spunta = tutti i servizi attivi.",
+    "en": "None selected = all enabled services.",
+    "de": "Keine Auswahl = alle aktiven Dienste."
+  },
+  "save_alert": {
+    "it": "Salva avviso",
+    "en": "Save alert",
+    "de": "Hinweis speichern"
+  },
+  "add_services": {
+    "it": "Aggiungi servizi nella scheda Notifiche.",
+    "en": "Add services on the Notifications tab.",
+    "de": "Füge unter Benachrichtigungen Dienste hinzu."
+  },
+  "select_zone": {
+    "it": "— zona —",
+    "en": "— zone —",
+    "de": "— Zone —"
+  },
+  "select_camera": {
+    "it": "— camera —",
+    "en": "— camera —",
+    "de": "— Kamera —"
+  },
+  "no_cameras": {
+    "it": "Nessuna camera",
+    "en": "No cameras",
+    "de": "Keine Kameras"
+  },
+  "known": {
+    "it": "nota",
+    "en": "known",
+    "de": "bekannt"
+  },
+  "unknown": {
+    "it": "ignota",
+    "en": "unknown",
+    "de": "unbekannt"
+  },
+  "no_reads": {
+    "it": "Nessuna lettura",
+    "en": "No reads",
+    "de": "Keine Erkennungen"
+  },
+  "no_configured_cameras": {
+    "it": "Nessuna camera configurata.",
+    "en": "No cameras configured.",
+    "de": "Keine Kameras eingerichtet."
+  },
+  "ha_camera_option": {
+    "it": "Camera HA",
+    "en": "HA camera",
+    "de": "HA-Kamera"
+  },
+  "stream_example": {
+    "it": "stream (es. reolink_1)",
+    "en": "stream (e.g. reolink_1)",
+    "de": "Stream (z. B. reolink_1)"
+  },
+  "save_camera": {
+    "it": "Salva camera",
+    "en": "Save camera",
+    "de": "Kamera speichern"
+  },
+  "no_image": {
+    "it": "senza immagine",
+    "en": "no image",
+    "de": "kein Bild"
+  },
+  "friend_car": {
+    "it": "Etichetta (es. Golf amico)",
+    "en": "Label (e.g. friend’s Golf)",
+    "de": "Bezeichnung (z. B. Golf eines Freundes)"
+  },
+  "add": {
+    "it": "Aggiungi",
+    "en": "Add",
+    "de": "Hinzufügen"
+  },
+  "ignore": {
+    "it": "Ignora",
+    "en": "Dismiss",
+    "de": "Ignorieren"
+  },
+  "pending_empty": {
+    "it": "Nessuna targa in attesa.",
+    "en": "No plates pending review.",
+    "de": "Keine Kennzeichen zur Bestätigung."
+  },
+  "actions_short": {
+    "it": " az.",
+    "en": " actions",
+    "de": " Aktionen"
+  },
+  "zone_prefix": {
+    "it": " · zona ",
+    "en": " · zone ",
+    "de": " · Zone "
+  },
+  "read_plate": {
+    "it": "Letta ",
+    "en": "Read ",
+    "de": "Erkannt: "
+  },
+  "allowed_suffix": {
+    "it": " · autorizzata",
+    "en": " · allowed",
+    "de": " · freigegeben"
+  },
+  "not_allowed_suffix": {
+    "it": " · non autorizzata",
+    "en": " · not allowed",
+    "de": " · nicht freigegeben"
+  },
+  "off_badge": {
+    "it": "off",
+    "en": "off",
+    "de": "aus"
+  },
+  "target_on": {
+    "it": "on",
+    "en": "on",
+    "de": "aktiv"
+  },
+  "score_inline": {
+    "it": "score",
+    "en": "confidence",
+    "de": "Konfidenz"
+  },
+  "country_it": {
+    "it": "Italia",
+    "en": "Italy",
+    "de": "Italien"
+  },
+  "country_fr": {
+    "it": "Francia",
+    "en": "France",
+    "de": "Frankreich"
+  },
+  "country_de": {
+    "it": "Germania",
+    "en": "Germany",
+    "de": "Deutschland"
+  },
+  "country_at": {
+    "it": "Austria",
+    "en": "Austria",
+    "de": "Österreich"
+  },
+  "country_ch": {
+    "it": "Svizzera",
+    "en": "Switzerland",
+    "de": "Schweiz"
+  },
+  "country_es": {
+    "it": "Spagna",
+    "en": "Spain",
+    "de": "Spanien"
+  },
+  "country_gb": {
+    "it": "Regno Unito",
+    "en": "United Kingdom",
+    "de": "Vereinigtes Königreich"
+  },
+  "country_nl": {
+    "it": "Paesi Bassi",
+    "en": "Netherlands",
+    "de": "Niederlande"
+  },
+  "country_be": {
+    "it": "Belgio",
+    "en": "Belgium",
+    "de": "Belgien"
+  },
+  "country_pt": {
+    "it": "Portogallo",
+    "en": "Portugal",
+    "de": "Portugal"
+  },
+  "country_pl": {
+    "it": "Polonia",
+    "en": "Poland",
+    "de": "Polen"
+  },
+  "country_any": {
+    "it": "Qualsiasi (generico)",
+    "en": "Any (generic)",
+    "de": "Beliebig (allgemein)"
+  },
+  "country_custom": {
+    "it": "Personalizzato (regex)",
+    "en": "Custom (regex)",
+    "de": "Benutzerdefiniert (Regex)"
+  },
+  "persistent_notification": {
+    "it": "Notifica persistente HA",
+    "en": "Persistent HA notification",
+    "de": "Dauerhafte HA-Benachrichtigung"
+  },
+  "language": {
+    "it": "Lingua",
+    "en": "Language",
+    "de": "Sprache"
+  },
+  "source_local": {
+    "it": "local",
+    "en": "local",
+    "de": "lokal"
+  },
+  "source_cloud": {
+    "it": "cloud",
+    "en": "cloud",
+    "de": "Cloud"
+  },
+  "source_frigate": {
+    "it": "Frigate",
+    "en": "Frigate",
+    "de": "Frigate"
+  },
+  "mqtt_host": {
+    "it": "MQTT host",
+    "en": "MQTT host",
+    "de": "MQTT-Host"
+  },
+  "go2rtc_stream": {
+    "it": "stream go2rtc",
+    "en": "go2rtc stream",
+    "de": "go2rtc-Stream"
+  },
+  "go2rtc_stream_option": {
+    "it": "Stream go2rtc",
+    "en": "go2rtc stream",
+    "de": "go2rtc-Stream"
+  },
+  "error_cooldown": {
+    "it": "cooldown",
+    "en": "cooldown",
+    "de": "Wartezeit läuft"
+  },
+  "error_missing_token": {
+    "it": "token Plate Recognizer non configurato",
+    "en": "Plate Recognizer token not configured",
+    "de": "Plate Recognizer-Token nicht eingerichtet"
+  },
+  "error_budget": {
+    "it": "budget giornaliero chiamate raggiunto",
+    "en": "daily request limit reached",
+    "de": "Tägliches Anfragelimit erreicht"
+  },
+  "error_busy": {
+    "it": "scansione già in corso",
+    "en": "scan already in progress",
+    "de": "Erkennung läuft bereits"
+  },
+  "error_gate": {
+    "it": "gate_entity non configurata",
+    "en": "gate_entity not configured",
+    "de": "gate_entity nicht eingerichtet"
+  },
+  "error_camera": {
+    "it": "camera non configurata",
+    "en": "camera not configured",
+    "de": "Kamera nicht eingerichtet"
+  },
+  "error_snapshot": {
+    "it": "snapshot fallito: ",
+    "en": "snapshot failed: ",
+    "de": "Schnappschuss fehlgeschlagen: "
+  },
+  "error_network": {
+    "it": "errore rete: ",
+    "en": "network error: ",
+    "de": "Netzwerkfehler: "
+  }
+}

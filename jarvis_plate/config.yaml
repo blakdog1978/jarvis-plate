@@ -1,5 +1,5 @@
 name: Jarvis Plate
-version: "0.2.2"
+version: "0.3.0"
 slug: jarvis_plate
 description: Riconoscimento targhe unificato con pannello, whitelist, storico e regole a zone
 url: https://github.com/blakdog1978/jarvis-plate

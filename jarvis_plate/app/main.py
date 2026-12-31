@@ -21,6 +21,7 @@ from typing import Any
 import httpx
 from fastapi import FastAPI, HTTPException, Request
 from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, Response
+from i18n import render_ui
 
 DATA_DIR = Path(os.getenv("DATA_DIR", "/data"))
 DATA_DIR.mkdir(parents=True, exist_ok=True)
@@ -1328,8 +1329,8 @@ app = FastAPI(title="Jarvis Plate", lifespan=lifespan)
 
 
 @app.get("/", response_class=HTMLResponse)
-async def index() -> HTMLResponse:
-    return HTMLResponse((STATIC_DIR / "index.html").read_text(encoding="utf-8"))
+async def index(lang: str = "it") -> HTMLResponse:
+    return HTMLResponse(render_ui(lang))
 
 
 def _safe_cfg(cfg: dict[str, Any]) -> dict[str, Any]:
